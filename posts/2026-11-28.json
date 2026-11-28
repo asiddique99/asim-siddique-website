@@ -1,0 +1,36 @@
+{
+  "slug": "2026-11-28-ai-agent-costs-are-a-control-problem",
+  "date": "2026-11-28",
+  "title": "AI agent costs are becoming a governance problem, not just a budget line",
+  "summary": "Surveys this year show token costs forcing enterprises to freeze, redesign or cancel AI work, and few can forecast spend. Agent costs vary widely per task, so they need the same limits and monitoring as any shared resource.",
+  "content": [
+    "Most of the AI agent conversations I follow are about what agents should be allowed to do. A quieter problem is in the budget. Several surveys published this year point the same way: AI spending, and agent workloads in particular, is harder to predict than most finance and IT teams planned for, and the surprise is changing decisions.",
+    "A Cloudera study reported by IT Pro in late October found that 89% of enterprises had scaled back or redesigned AI plans this year because of token costs, and 45% had moved AI workloads because of cost volatility. Only 27% said they could measure end-to-end AI costs very accurately. A Mavvrik report covered by CFO Dive found that 62% of organizations said an unexpected AI cost had materially altered a business decision in the past year. Within that group, 25% delayed or canceled an AI initiative and 33% imposed emergency spending freezes. Only 11% said they could forecast AI spending within plus or minus 10%, down from 15% in 2025.",
+    "Agents make this worse because their cost is not fixed per request. TechRepublic, summarizing a Microsoft Research study on a coding benchmark, reported that identical tasks could vary by up to 30 times in total token spend, and that a model's own prediction of its token use correlated with actual use at no better than 0.39. CIO Dive quoted Gartner's Rita Sallam making the related point that cost per completed task can rise even while cost per token falls, because agentic workflows take more steps.",
+    "In a WitnessAI survey of 300 executives reported by CFO Dive, 68% of U.S. companies said at least some AI initiatives ran over budget in the past year, and 30% said unmanaged or poorly governed AI usage had led to overruns. The Mavvrik data adds that 98% of engineering organizations use AI coding assistants, but only 42% include that spending in their AI cost reporting.",
+    "From an operations and compliance seat, I read this as a control problem more than a pricing problem. We already know how to handle shared resources that can run away: quotas, chargeback, capacity planning and alerts. Agents need the same treatment. Give each agent an owner and a cost center, set hard spending and step limits per task, log token use alongside the actions the agent took, and review the outliers the way you would review unusual access. An agent that loops for an hour is both a cost event and a possible reliability or security event.",
+    "The practical takeaway is simple. If you cannot say what an agent costs per completed task, you cannot say whether it is worth running, and you probably cannot say what it is doing either."
+  ],
+  "sources": [
+    {
+      "title": "IT Pro - 89% of enterprises have scaled back AI deployments over token costs, and they're still struggling to track spending",
+      "url": "https://www.itpro.com/technology/artificial-intelligence/ais-price-tag-is-starting-to-shape-its-path-through-the-enterprise-89-percent-of-enterprises-have-scaled-back-ai-deployments-over-token-costs-and-theyre-still-struggling-to-track-spending"
+    },
+    {
+      "title": "CFO Dive - 1 in 4 companies delay or cancel an AI project over cost",
+      "url": "https://www.cfodive.com/news/1-in-4-companies-delay-cancel-ai-projects-over-cost/827524/"
+    },
+    {
+      "title": "CFO Dive - Nearly 7 in 10 firms report AI cost overruns",
+      "url": "https://www.cfodive.com/news/7-10-firms-report-ai-cost-overruns/825961/"
+    },
+    {
+      "title": "TechRepublic - AI Agent Cloud Costs Are Making Enterprise Budgets Harder to Predict",
+      "url": "https://www.techrepublic.com/article/news-ai-agent-cloud-costs/"
+    },
+    {
+      "title": "CIO Dive - Surprise AI costs threaten enterprise implementations",
+      "url": "https://www.ciodive.com/news/mavvrik-AI-cost-overruns-CIO/827130/"
+    }
+  ]
+}
