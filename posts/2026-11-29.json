@@ -1,0 +1,27 @@
+{
+  "slug": "2026-11-29-gao-ai-agents-cyber-defense-guardrails",
+  "date": "2026-11-29",
+  "title": "GAO asks when an AI agent should be allowed to defend a network on its own",
+  "summary": "A new GAO report on AI and cybersecurity lists policy options that would require human sign-off for consequential AI actions and a deterministic fallback for critical defenses. The UK NCSC's latest advice points the same way: fix the basics first.",
+  "content": [
+    "Most of the AI agent adoption debate has been about business workflows. This week I spent time on a different question: how much autonomy should an agent get when its job is security itself? On November 20 the U.S. Government Accountability Office published a report, GAO-27-108458, titled \"AI and Cybersecurity: Technologies Can Magnify Cyberattacks and Enhance Cyber Defense.\" It is worth reading by anyone thinking about agents in a security operations center.",
+    "GAO says AI has increased the precision, accuracy and speed of cyberattacks, and it names an emerging trend: agentic AI used to carry out multiple stages of an attack with minimal human input. One example in the report is from June 2026, when a threat actor used multiple AI agents to test malicious code against different security products to evade detection. On the defense side, GAO says AI tools are difficult to test and that there is insufficient data and guidance on how to use them. The experts it consulted noted there are no widely accepted evaluation criteria for offensive or defensive AI capabilities.",
+    "The useful part is the list of policy options. GAO sets out four goals and 16 options. Several are directly about agent autonomy: require human authorization for consequential AI-initiated cybersecurity actions, establish a deterministic AI fallback capability for critical cybersecurity functions, validate AI tool output before and during deployment, and restrict autonomous and nondeterministic AI in consequential functions pending certification. These are options for policymakers, not rules, but they describe a clear line between what an agent may recommend and what it may do.",
+    "The UK's National Cyber Security Centre arrived at a similar place from the attacker side. In advice issued on November 24 about autonomous offensive frameworks, it said these tools mostly exploit low-hanging fruit such as API weaknesses, default or leaked credentials and infrastructure-as-code misconfigurations. Its recommendations are familiar: asset management, locked-down perimeter services, logging, rate limits on accounts and API tokens, and honeytokens to waste an agent's attempts. It says agentic defense will eventually help, but hygiene comes first.",
+    "From a compliance and operations seat, I read this as a design pattern. Let defensive agents triage, enrich and propose. Put a named human approval step in front of actions that block accounts, change firewall rules or isolate production systems. Keep a scripted, deterministic runbook that works when the agent is wrong or unavailable, and test it during disaster recovery exercises. Log the agent's inputs and decisions in the same audit trail as human operators. This also lines up with the May 2026 joint guidance from CISA and its partners, which tells organizations to limit agent autonomy and align agent risk with their existing security frameworks."
+  ],
+  "sources": [
+    {
+      "title": "U.S. GAO - AI and Cybersecurity: Technologies Can Magnify Cyberattacks and Enhance Cyber Defense (GAO-27-108458)",
+      "url": "https://www.gao.gov/products/gao-27-108458"
+    },
+    {
+      "title": "Infosecurity Magazine - NCSC shares guidance to tackle agentic threat from ARTEX-like tools",
+      "url": "https://www.infosecurity-magazine.com/news/ncsc-tips-tackle-agentic-threat/"
+    },
+    {
+      "title": "CISA - CISA and Partners Release Guidance on Adopting Agentic AI Services",
+      "url": "https://content.govdelivery.com/accounts/USDHSCISA/bulletins/41544ff"
+    }
+  ]
+}
