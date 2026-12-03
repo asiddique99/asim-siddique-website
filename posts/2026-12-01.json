@@ -1,0 +1,28 @@
+{
+  "slug": "2026-12-01-agents-are-in-production-running-them-is-the-hard-part",
+  "date": "2026-12-01",
+  "title": "AI agents are in production. Running them is the hard part",
+  "summary": "Genpact finds 79% of large enterprises have AI agents in production, but only 15% have tied the spend to P&L results. G2 review data shows buyers trust their agents yet still keep them on a short leash.",
+  "content": [
+    "Two pieces of research from the past few weeks describe the same gap from different angles. Getting AI agents into production is no longer the hard step for large companies. Operating them, measuring them and trusting them to act alone is where most organizations are stuck.",
+    "Genpact released a report on November 12 called Autonomy in Practice, based on a poll of more than 2,000 senior executives at companies with $1 billion to more than $50 billion in annual revenue. It found that 79% of these enterprises have AI agents in production. Only 20% use agents broadly and consistently across functions, and only 15% have fully tied their AI investment to P&L outcomes. On average, 49% of AI initiatives funded in the past 24 months delivered the value expected, and 9% have completed significant changes to their operating model. Genpact's technology chief Sanjeev Vohra summed it up: deploying agents has become easy, and running them is the hard part.",
+    "The same survey says AI now leads or fully handles 40% of decisions, more than double the share a year earlier. Yet at each decision stage, people still make or audit the decision in at least 87% of cases. Among respondents with agents in production, 92% kept human headcount the same or increased it.",
+    "G2's analysis of 3,222 enterprise reviews of AI agent products points the same way. 77% of reviewers trust their agent quite a bit or very much, but only 7% want it to have total autonomy. 60% prefer autonomy with guardrails. When asked what would raise their trust, 79% picked a visibility or control fix, such as explanations of decisions, more guardrail settings or warnings before questionable actions. Only 21% asked for better reliability. G2 also reports that the average share of users who fully adopted an agent fell from 68% in 2024 to 55% in 2026, and that setup complexity was the top complaint.",
+    "In security and compliance this is a familiar pattern. A system gets installed long before anyone owns its outcomes, its controls or its evidence trail. The surveys suggest the missing pieces are operational, not technical: a named owner for each agent, a measured business result, and a record of what the agent decided and why.",
+    "My practical takeaway is to treat each production agent like any other privileged service. Give it an accountable owner, log its decisions in a form an auditor can review, and define in writing which decisions it may make alone and which a person must approve. That is also what the buyers in G2's data are asking vendors to provide, and it is the work that turns agents in production into agents that pay for themselves."
+  ],
+  "sources": [
+    {
+      "title": "Genpact via PR Newswire - 79% of Enterprises Report AI Agents in Production, but Only 15% Have Fully Tied AI Investment to P&L Outcomes",
+      "url": "https://www.prnewswire.com/news-releases/79-of-enterprises-report-ai-agents-in-production-but-only-15-have-fully-tied-ai-investment-to-pl-outcomes-302937385.html"
+    },
+    {
+      "title": "The Cryptonomist - Enterprise AI adoption: 79% have agents live, but just 15% tie spend to profits",
+      "url": "https://en.cryptonomist.ch/2026/11/12/enterprise-ai-adoption/"
+    },
+    {
+      "title": "G2 - Stop Selling Autonomy: What 3,222 Enterprise Reviews Say AI Agent Buyers Want",
+      "url": "https://learn.g2.com/ai-agent-adoption-trends-enterprises-2026"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "2026-11-30-healthcare-buyers-rank-agent-security-above-integration",
+  "date": "2026-11-30",
+  "title": "Healthcare buyers rank AI agent security above EHR integration",
+  "summary": "A new Black Book panel finds 52.7% of healthcare operators run at least one live agentic workflow, and 92.3% call security, identity and permissions a top buying criterion. Only 36.8% feel ready to govern agents that act on their own.",
+  "content": [
+    "I work in health insurance security and compliance, so a healthcare-specific read on AI agents gets my attention. Black Book Research released a 47-page outlook on November 11 built on input from 182 U.S. operators across hospitals, health systems, medical groups and health plans, plus 72 advisors. It is a purposive panel, and Black Book says plainly that the findings describe the participants, not national adoption rates. Still, the direction is useful.",
+    "Adoption is real. In the panel, 52.7% report at least one live agentic workflow, and 79.7% expect AI agents to be a standard part of the workforce by the end of 2028. Among the 96 operators already in production, 53.1% say agents prevented or deferred planned hiring and 47.9% cut overtime or premium labor. Only 13.5% eliminated occupied positions.",
+    "The buying criteria are what stood out to me. Security, identity and permissions ranked first, rated very important or critical by 92.3% of operators. That edged out integration with the EHR and other core systems at 89.6%, and auditability and action traceability came in at 87.4%. When buyers put identity ahead of integration, they are telling vendors that an agent nobody can scope or trace will not get through procurement.",
+    "Readiness lags that intent. Only 36.8% rate their organization very or fully ready to govern what Black Book calls Level 4 autonomy, where the agent acts within defined policies and people handle the exceptions. ROI is also unsettled: 35.4% of production users report positive ROI backed by a finance review, while 31.2% see benefits that finance has not yet validated.",
+    "The market is moving anyway. Healthcare Dive, summarizing a report that polled more than 550 U.S. healthcare and life sciences executives, puts health AI spending at $3.7 billion, more than double the prior year. It notes deals that bring AI into prior authorization, including Abridge with Availity, and an ARPA-H investment of $62.7 million in agents that monitor heart failure patients around the clock between visits.",
+    "My takeaway for security and compliance teams: write the vendor questions now. Ask how each agent is identified, which permissions it holds and who approves them, whether every action lands in a log you can hand to an auditor, and how fast you can pause it. Black Book's own governance guidance covers the same ground: ownership, access permissions, action logs and the ability to stop automated work. If a vendor cannot answer those four, the agent is not ready for systems that hold protected health information."
+  ],
+  "sources": [
+    {
+      "title": "Health Technology Net - Healthcare Leaders Identify Priorities for Agentic AI Adoption in 2027-2028 (Black Book)",
+      "url": "https://healthtechnologynet.com/2026/11/11/healthcare-leaders-identify-priorities-for-agentic-ai-adoption-in-2027-2028-black-book/"
+    },
+    {
+      "title": "Healthcare Dive - Health AI spend doubles as providers invest in clinical copilots, front-office AI",
+      "url": "https://www.healthcaredive.com/news/health-ai-spend-doubles-as-providers-invest-in-clinical-copilots-front-off/874752/"
+    }
+  ]
+}

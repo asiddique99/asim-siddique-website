@@ -1,0 +1,28 @@
+{
+  "slug": "2026-12-02-aws-gives-ai-agents-their-own-identities-and-rules",
+  "date": "2026-12-02",
+  "title": "AWS gives AI agents their own identities and rules they cannot override",
+  "summary": "At re:Invent, AWS announced per-agent identities and Greenlight, a preview service that enforces rules outside the agent. Survey data shows why: many organizations still run agents on shared or human accounts.",
+  "content": [
+    "At its re:Invent keynote on December 1, AWS spent a large part of its agent announcements on identity, access and rules rather than on smarter models. The cloud providers are starting to treat an AI agent as a principal that needs its own credentials and boundaries, not as a feature that borrows someone else's.",
+    "According to AWS, the new IAM for agents gives each agent its own identity built on existing IAM roles and policies, so customers can define what an agent may access and see which actions it took. ITPro's coverage adds that every agent and sub-agent is meant to get a verifiable identity with its own credentials. Alongside that, AWS Greenlight, in preview, turns policies and procedures into deterministic rules and enforces them outside the agent, even when the agent makes a wrong decision. Matt Garman said it starts with baseline rules to prevent things like data sharing or privilege escalation, then recommends more rules based on a company's own processes. AWS also announced AWS Assurance, which collects evidence and maps it to regulatory and custom frameworks, including for agents built on AgentCore.",
+    "The reason this matters shows up in the numbers DQ gathered the same day. A Cloud Security Alliance research note found that 68% of organizations cannot reliably tell agent activity from human activity in their logs, 43% use shared service accounts for agents, and 31% let agents run under a human user's identity. Deloitte's State of AI in the Enterprise 2026 found only 21% of organizations have a mature governance model for agentic AI. Shared accounts and borrowed identities are exactly the patterns that break least privilege and make audit trails useless.",
+    "Two design choices here line up with long-standing control principles. A distinct identity per agent restores individual accountability, the first thing an auditor asks for. Enforcing rules outside the agent keeps the component making decisions from also deciding whether it is allowed to act.",
+    "My practical takeaway is that you do not need to wait for any one vendor to apply this. Inventory every agent and the account it runs under. Retire shared service accounts and any agent acting as a named person. Give each agent a narrowly scoped role, log its actions under its own identity, and put hard limits, such as no privilege changes and no external data transfer, in a policy layer the agent cannot edit. Then make sure your evidence collection covers agents the same way it covers people.",
+    "Preview features will change, and it is too early to judge how well they work in practice. But when the largest cloud provider treats agent identity and external policy enforcement as baseline infrastructure, it gets harder to explain why your own agents still run on someone else's credentials."
+  ],
+  "sources": [
+    {
+      "title": "AWS News Blog - AWS builds for more ambitious agents",
+      "url": "https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/"
+    },
+    {
+      "title": "ITPro - AWS re:Invent 2026: All the news, updates, and announcements",
+      "url": "https://www.itpro.com/it-infrastructure/live/aws-re-invent-2026-all-the-news-updates-and-announcements-from-the-day-one-keynote"
+    },
+    {
+      "title": "DQ India - Enterprises give AI agents employee-level access as governance lags",
+      "url": "https://www.dqindia.com/data-and-ai/enterprises-ai-agents-employee-access-governance-gaps-12855514"
+    }
+  ]
+}

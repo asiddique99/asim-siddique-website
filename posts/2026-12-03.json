@@ -1,0 +1,32 @@
+{
+  "slug": "2026-12-03-agent-governance-needs-an-emergency-change-path",
+  "date": "2026-12-03",
+  "title": "AI agent governance needs an emergency change path, not just a policy",
+  "summary": "EY found 98% of large US companies have an AI governance policy, yet 47% have skipped it for urgent deployments. If urgency is predictable, the exception process should be designed, not improvised.",
+  "content": [
+    "EY's first US AI Risk and Governance Survey asked 202 senior AI decision-makers at companies with at least $1 billion in annual revenue how they control AI. On paper the answer looks good: 98% have formal AI governance policies and 98% run a formal AI assurance review at least once a year. But 47% said their organization has skipped its AI governance process for urgent deployments.",
+    "That matters more for agents than for other AI. EY reports that 91% of respondents use agentic AI in pilots or production, and 85% of those users say at least some agents act without real-time human involvement. 49% say their governance framework has not been updated for agentic AI, and 26% say they cannot detect unauthorized agents operating internally. An agent pushed out under deadline pressure is exactly the kind that tends to run with borrowed credentials and nobody named as its owner.",
+    "The harm is not hypothetical. 89% encountered AI-related risks in the past year, and 36% had an AI incident or failure with a materially negative impact. A Dataquest roundup of recent research cites a Kore.ai index in which 82% of IT and business leaders said agents had taken consequential production actions, while 70% could not trace a failure back to the responsible agent.",
+    "I do not read the 47% as proof that people ignore rules. I read it as proof that the process has no fast lane. Infrastructure teams solved this long ago with emergency change management. You allow the urgent change, but it goes through a defined path: a named approver, a minimum set of checks, a time limit, and a mandatory review after the fact. Skipping the process becomes a recorded exception instead of a quiet one.",
+    "For AI agents, a practical version would look like this. Every agent, emergency or not, is registered with an owner and its own identity rather than a shared or human account. The emergency path grants the narrowest scope the task needs and an expiry date on its credentials. Logging is on from the first action. Within a set number of days the agent either passes the normal review or is shut off automatically. EY's own assurance data shows reviews work when they happen: among organizations that ran them, 64% significantly modified at least a quarter of their AI systems and 25% stopped at least a quarter altogether.",
+    "EY's Richard Jackson said that moving fast and applying appropriate governance are not mutually exclusive. I agree, but only if the governance process is built for the speed the business actually runs at. Otherwise the policy stays at 98% and the practice quietly drops toward half."
+  ],
+  "sources": [
+    {
+      "title": "EY - EY survey finds that autonomous AI implementation outpaces oversight, yielding an AI governance gap",
+      "url": "https://www.ey.com/en_us/newsroom/2026/09/ey-survey-finds-that-autonomous-ai-implementation-outpaces-oversight-yielding-an-ai-governance-gap"
+    },
+    {
+      "title": "Techstrong.ai - EY survey finds AI governance falling behind agentic AI adoption",
+      "url": "https://techstrong.ai/articles/ey-survey-finds-ai-governance-falling-behind-agentic-ai-adoption/"
+    },
+    {
+      "title": "CDO Magazine - AI governance isn't keeping pace with agentic AI, EY survey finds",
+      "url": "https://www.cdomagazine.tech/aiml/ai-governance-isnt-keeping-pace-with-agentic-ai-ey-survey-finds"
+    },
+    {
+      "title": "Dataquest - Enterprises give AI agents employee-level access as governance lags",
+      "url": "https://www.dqindia.com/data-and-ai/enterprises-ai-agents-employee-access-governance-gaps-12855514"
+    }
+  ]
+}
