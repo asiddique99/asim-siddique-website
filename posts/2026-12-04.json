@@ -1,0 +1,24 @@
+{
+  "slug": "2026-12-04-ai-agents-are-making-decisions-few-firms-can-oversee",
+  "date": "2026-12-04",
+  "title": "AI agents are making real decisions, but few firms can oversee all of them",
+  "summary": "A new EY survey of 1,754 leaders finds 41% let AI agents make or approve material decisions, yet only 6% have monitoring, detection and recovery across most of their agents. Autonomy should be earned with evidence.",
+  "content": [
+    "EY published a survey on December 3 that puts numbers on something many of us in controls work have suspected. It covered 1,754 senior leaders, including 148 government officials, at organizations in 25 countries that already use AI agents. Fieldwork ran from July 17 to August 19, 2026, with Oxford Economics. EY notes the results are self-reported and unweighted, so the comparisons show association, not cause.",
+    "The headline finding is the gap between authority and oversight. 41% of organizations let agents make or approve material business decisions. 21% let them initiate financial transactions and 19% let them sign and execute contracts. Yet only 6% have what EY calls an agentic chain of control, meaning monitoring, detection and recovery across most or all of their agents. And 99% reported at least one agent issue or near miss in the past 12 months that needed intervention, although the survey did not measure severity.",
+    "The basics are only partly in place. 65% say they can immediately halt an agent or revoke its access, and 52% apply live monitoring to most or all agents. 62% say capable human judgment covers most or all agents, but only 23% apply it consistently to every agent. The firms with a full chain of control were more willing to let agents act without prior approval on financial transactions (54% versus 33%) and more likely to cite task-level savings as a top outcome (64% versus 39%).",
+    "PwC's November 24 paper on agentic AI in financial reporting describes the same idea from the auditor's side. It says control rigor should reflect both the agent's autonomy and the risk of its activities, and that hallucination, model drift and bias are not readily addressed by traditional controls. Its approach is to start with human-in-the-loop oversight, validate outputs, learn the failure modes, and expand autonomy only as reliability is demonstrated. It also advises aligning with external auditors early.",
+    "From a security and compliance seat, my takeaway is to treat agent authority like any other privileged entitlement. Write down which decisions each agent may make and tie that limit to the consequence of being wrong, not to how capable the model looks in a demo. Then make sure every agent with that authority has three things you can show an auditor: a log of what it did, an alert when it does something outside its lane, and a tested way to reverse or stop it.",
+    "The EY numbers suggest that the organizations getting value are not the ones moving fastest. They are the ones who can prove their agents are under control, and who granted more autonomy because they had that proof."
+  ],
+  "sources": [
+    {
+      "title": "EY via PR Newswire - EY survey: Organizations with connected AI agent controls more likely to report greater savings and to reinvest in growth",
+      "url": "https://www.prnewswire.com/news-releases/ey-survey-organizations-with-connected-ai-agent-controls-more-likely-to-report-greater-savings-and-to-reinvest-in-growth-302957206.html"
+    },
+    {
+      "title": "PwC - Earning autonomy: A control framework for agentic AI in financial reporting",
+      "url": "https://www.pwc.com/us/en/services/consulting/risk-regulatory/enterprise-risk-management-controls/internal-audit-services/earning-autonomy.html"
+    }
+  ]
+}
