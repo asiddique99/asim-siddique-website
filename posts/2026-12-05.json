@@ -1,0 +1,24 @@
+{
+  "slug": "2026-12-05-uk-regulators-say-firms-stay-accountable-for-ai-agents",
+  "date": "2026-12-05",
+  "title": "UK regulators say firms stay accountable for the AI agents they deploy",
+  "summary": "The FCA and the ICO both published positions on agentic AI in late November. The message is the same: existing rules already apply, and an AI agent does not move responsibility away from the firm or its senior managers.",
+  "content": [
+    "Two UK regulators published positions on AI agents on 24 November, and they line up on one point. Deploying an agent, or relying on one from a vendor, does not shift responsibility for what it does. The firm that puts the agent to work owns the outcome.",
+    "The Financial Conduct Authority's page, Our approach to agentic AI, says responsibility for regulatory obligations remains with the firm and its senior managers, and that senior managers are responsible for any AI models deployed in their area of the business. It points firms to the Consumer Duty, including avoiding foreseeable harm and providing redress when things go wrong. It also warns that describing yourself as a technology provider does not mean you do not need to be authorised, and lists payments, financial promotions, credit broking and financial advice as activities an agent might stray into.",
+    "The FCA also looks at the other side of the counter: customers who send their own agents. It asks firms to consider how they establish that they are dealing with an agent, what consents are in place, what the agent is allowed to do, and whether it is appropriate to accept payments instructed by an agent. On 4 December the FCA updated the page to announce a dedicated agentic payments policy sprint for firms, policymakers and technology providers.",
+    "The Information Commissioner's Office made the same point for personal data. Its 24 November blog reminds developers of consumer agentic AI services that data protection law already applies, asks for privacy by design and default, and says organisations must be able to demonstrate compliance on an ongoing basis. It flags that the dynamic way agents gain data access permissions may itself create security risks, and says it will act where firms rush to market without safeguards. ICO guidance on agentic AI is due in spring 2027.",
+    "None of this is new law, and that is the point. Regulators are telling firms that the rules they already follow cover agents. From a security and compliance seat, I read that as a request for evidence. If an examiner asks who approved an agent, what it can reach, and what it did on a given day, the answer has to come from records, not from a vendor's brochure.",
+    "Two practical steps follow. First, give every internal agent a named owner and treat it like a privileged service account: minimal access, logged actions, and a fast way to stop it. Second, decide now how your front door will handle agents acting for customers, including how you identify them, what proof of consent you accept, and which transactions still need a human."
+  ],
+  "sources": [
+    {
+      "title": "Financial Conduct Authority - Our approach to agentic AI",
+      "url": "https://www.fca.org.uk/firms/innovation/ai-approach/agentic-ai"
+    },
+    {
+      "title": "Information Commissioner's Office - Developers creating agentic AI services for consumers reminded to meet their data protection responsibilities",
+      "url": "https://ico.org.uk/about-the-ico/media-centre/news-and-blogs/2026/11/developers-creating-agentic-ai-services-for-consumers-reminded-to-meet-their-data-protection-responsibilities"
+    }
+  ]
+}
