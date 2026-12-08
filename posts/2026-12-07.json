@@ -1,0 +1,28 @@
+{
+  "slug": "2026-12-07-cisa-agentic-attack-tools-speed-not-new-tricks",
+  "date": "2026-12-07",
+  "title": "CISA says agentic attack tools add speed, not new tricks",
+  "summary": "CISA reports numerous incidents involving agentic offensive frameworks such as ARTEX and Cairn. Its advice is familiar hygiene, but the real gap is how fast an organization is allowed to act.",
+  "content": [
+    "On December 1, CISA issued guidance on defending against what it calls agentic offensive frameworks, or AOFs. These are LLM-driven tools that use agents to automate stages of an attack. The bulletin names ARTEX, Cairn, PentAGI, HexStrike and Cyber Strike AI, and says CISA has observed and responded to numerous incidents involving them across federal civilian agencies, state and local governments and critical infrastructure. It did not say which agencies were hit or how many.",
+    "The most useful line in the bulletin is also the least dramatic. CISA says AOFs do not change the tactics, techniques and procedures attackers use or the vulnerabilities they target. What changes is speed and scale. Federal News Network reported that the FBI's Brett Leatherman said ARTEX let attackers, in some cases, go from targeting an organization to privileged access within three hours.",
+    "So the recommended controls look familiar: limit internet-facing assets, patch promptly with the highest-risk vulnerabilities first, use phishing-resistant MFA, apply least privilege and segment networks. On detection, CISA asks for centralized logs in a SIEM that is protected from tampering, and for watching bursts of high-volume activity and unusual outbound connections. None of this is new. What is new is that the time to get it wrong has shrunk.",
+    "Two details matter for anyone running their own AI agents. First, CISA says public-facing appliances and service principals should have access only to the internal resources they need. Most enterprise agents run as service principals, so an over-permissioned agent identity is exactly the kind of foothold an automated attacker will find and use. Second, CISA lists API authorization abuse and exposed secrets or credentials among the scenarios incident response playbooks should cover. Agents live on APIs and tokens.",
+    "The harder gap is organizational. Help Net Security reported that the Cloud Security Alliance, drawing on a private briefing with more than 800 CISOs, sees buying cycles of two to four weeks for a new defense as a major gap, and says closing it takes leadership decisions about authority, budget and which tasks agents can take over. Florian Roth of Nextron Systems put it simply: an alert can arrive in seconds, while the decision to take a production system offline can take an hour.",
+    "My takeaway from a compliance and operations seat is to act on CISA's line about designating authorized users to perform preapproved and tested containment actions. Write down, in advance, who can isolate a host, revoke an agent's token or disable a service principal without waiting for a meeting. Then test it. Attackers have already adopted agents. The defender's speed limit is usually an approval chain, not a tool."
+  ],
+  "sources": [
+    {
+      "title": "CISA - Defending Against Malicious Use of Agentic Offensive Frameworks",
+      "url": "https://content.govdelivery.com/accounts/USDHSCISA/bulletins/434989d"
+    },
+    {
+      "title": "Federal News Network - CISA responding to 'numerous' AI-driven cyber incidents",
+      "url": "https://federalnewsnetwork.com/technology-main/2026/12/cisa-responding-to-numerous-ai-driven-cyber-incidents/"
+    },
+    {
+      "title": "Help Net Security - ARTEX, Cairn and friends: How to defend against agentic offensive frameworks",
+      "url": "https://www.helpnetsecurity.com/?p=392798"
+    }
+  ]
+}
