@@ -1,0 +1,28 @@
+{
+  "slug": "2026-12-08-revoking-a-compromised-ai-agent-should-have-a-tested-time-target",
+  "date": "2026-12-08",
+  "title": "Revoking a compromised AI agent should have a tested time target",
+  "summary": "RSA surveyed 2,551 leaders and found only about one in five can fully revoke a compromised agent's access within an hour. Revocation speed deserves a target and a test, the same way recovery time does.",
+  "content": [
+    "RSA released its 2027 ID IQ Report on AI agent security risks this week, based on a survey of 2,551 IT, security, AI, identity and compliance leaders in nine countries. The headline number is about speed. According to RSA, 78.6% of organizations need an hour or more to revoke a compromised agent's access, or cannot revoke it at all. TechTarget's reading of the same data puts it plainly: only 21% can fully revoke within an hour, 27% need more than a day, and about 2% do not know how.",
+    "The incidents are already here. RSA reports that 40.7% of respondents say an AI agent has caused a security incident at their organization, and 53.3% say they deploy agents faster than they can secure them. Those who deploy faster than they secure reported incidents at 60%, compared with 20% for those keeping pace. Incident rates also climb with scale, from 19% for organizations with fewer than 100 agents to 64% for those with more than 10,000.",
+    "The most useful comparison is revocation time against incidents. Organizations that can revoke an agent's access within an hour reported a 22% incident rate. Those needing more than a week reported 70%. This is survey data, so it shows a correlation, not proof that faster revocation prevents incidents. But it fits what operations teams already know: the organizations that can act quickly on access usually also know what they have and who owns it.",
+    "That ownership piece is the weak spot. Only 33% of organizations have more than half their agents tied to an identifiable human owner. You cannot revoke quickly what you cannot find, and you cannot get a fast decision when nobody is accountable. TechTarget also quotes Arkose Labs CEO Kevin Gosschalk on a technical trap: ending a single sign-on session may not revoke downstream tokens, and an agent can re-authenticate on its own.",
+    "My takeaway from a disaster recovery and compliance background is to treat agent revocation like a recovery time objective. Set a target, for example under an hour for any agent that touches sensitive data or can move money. Document the steps: disable the agent identity, revoke its tokens and API keys at every downstream system, and confirm it cannot re-authenticate. Then run that drill on a schedule and record the measured time as audit evidence.",
+    "RSA's own recommendations point the same way: know every agent and assign an owner, scope permissions to the task, put a named human in front of high-impact actions, and make revocation fast and routine. The word that matters there is routine. A kill switch nobody has tested is a hope, not a control."
+  ],
+  "sources": [
+    {
+      "title": "RSA - 2027 RSA ID IQ Report: AI Agent Security Risks",
+      "url": "https://www.rsa.com/resources/reports/id-iq/"
+    },
+    {
+      "title": "RSA via Business Wire (01net) - RSA Research: Nearly 80% of Organizations Need More than an Hour to Stop a Compromised Agent",
+      "url": "https://www.01net.it/rsa-research-nearly-80-of-organizations-need-more-than-an-hour-to-stop-a-compromised-agent/"
+    },
+    {
+      "title": "TechTarget - The AI agent kill switch problem: IAM can't keep up at machine speed",
+      "url": "https://www.techtarget.com/news/the-ai-agent-kill-switch-problem-iam-cant-keep-up-at-machine-speed/876597/"
+    }
+  ]
+}
