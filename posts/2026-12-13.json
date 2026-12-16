@@ -1,0 +1,28 @@
+{
+  "slug": "2026-12-13-google-workspace-agent-deadline-is-an-access-review",
+  "date": "2026-12-13",
+  "title": "Google's February deadline turns Workspace agents into an access review",
+  "summary": "From February 1, 2027, AI agents must reach Gmail, Drive and other Workspace data through Google's MCP servers or CLI, with their own OAuth clients. Seven weeks out, that is a ready-made reason to inventory every agent touching Workspace.",
+  "content": [
+    "On November 24, Google made its Workspace MCP servers and the Workspace CLI generally available and published a new Workspace AI Tools Addendum to its API terms. The rule is simple: AI agents must use the MCP servers or the CLI to reach Workspace data, rather than calling the Workspace REST APIs directly. Technical enforcement begins on February 1, 2027. That is about seven weeks from today, and the holidays sit in the middle of it.",
+    "The part I care most about is identity. Google asks developers to mark OAuth clients used by AI agents with the option \"Use this client for an AI-powered agent\" and to keep traditional features on a separate OAuth client. External agents must use dedicated client IDs with least-privilege scopes. Once an agent is labeled as an agent, admins can manage it in the Admin console under Security, API Controls, alongside human-in-the-loop rules and agent audit logs. Google says existing user-level DLP rules apply to agent use and that audit logs record agent actions and user confirmations.",
+    "The addendum also limits what happens to data after an agent reads it. It prohibits permanent raw storage and model training on Workspace data, keeping derived data beyond a defined window, and using agents to scrape the APIs, and it requires deletion when the user disconnects. Tech Stackups reports that Google can cap retention of things like embeddings and memory indexes at 30 days. For anyone who has sat through a records-retention audit, that is a new data flow to document.",
+    "There are practical gaps to plan for. Tech Stackups found the generally available Gmail MCP server can search and read threads and create drafts, but sending, replying and forwarding require partner access. The free Standard tier allows 5,000 MCP requests per day, per project, per product, and Scaled tier billing for Gmail, Calendar and Drive starts April 1, 2027. Agents that keep calling REST directly are held to Standard tier quotas.",
+    "My takeaway from a security and compliance view: treat the deadline as an access review you were going to need anyway. Pull the list of OAuth clients with Workspace scopes, identify which ones are driven by AI, and require each to have its own agentic client ID, a named owner and the narrowest scopes that work. Set the API Controls and confirmation policies before users connect new agents, not after. Then confirm that agent actions show up in the audit logs your monitoring already reads.",
+    "Vendor deadlines are rarely welcome, but this one pushes agents onto a governed path with a distinct identity, which is what least-privilege programs ask for anyway."
+  ],
+  "sources": [
+    {
+      "title": "Google Workspace Updates - Simplifying agent access while keeping organizations in control: MCP servers, CLI, standardized usage tiers, and admin policies",
+      "url": "https://workspaceupdates.googleblog.com/2026/11/mcp-servers-cli-standardized-usage-tiers-now-available.html"
+    },
+    {
+      "title": "Google Workspace Blog - Built for trust and control: New AI agent protections and developer tools in Google Workspace",
+      "url": "https://workspace.google.com/blog/product-announcements/built-for-trust-and-control-new-ai-agent-protections-and-developer-tools-in-google-workspace"
+    },
+    {
+      "title": "Tech Stackups - Google Will Make AI Agents Use Its Workspace MCP Servers. The Gmail One Can't Send Email",
+      "url": "https://techstackups.com/articles/google-workspace-ai-agents-mcp/"
+    }
+  ]
+}

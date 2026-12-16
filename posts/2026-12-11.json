@@ -1,0 +1,27 @@
+{
+  "slug": "2026-12-11-ai-cuts-are-landing-on-the-junior-pipeline",
+  "date": "2026-12-11",
+  "title": "AI job cuts are landing on the junior pipeline, not on layoffs",
+  "summary": "New OECD survey data shows few employers blame AI for cutting staff, but where AI does reduce headcount it mostly happens through hiring freezes that hit early-career workers. As agents take over routine work, that is a long-term operations risk.",
+  "content": [
+    "The OECD released new survey evidence on December 1 that should be read by anyone planning an AI agent rollout. The 2026 OECD AI Surveys of Employers and Workers cover more than 8,000 employers and more than 22,000 workers across 13 OECD countries. The headline is reassuring: AI-adopting employers were more likely to report increasing headcount in the past year (39%) than reducing it (11%). Of those that did reduce staff, only 9% said AI played a major role, which is about 1% of all adopters.",
+    "The detail underneath is less comfortable. Among employers whose reductions involved AI, 38% did it through hiring freezes, 28% through redundancies and 31% through both. And 47% of those employers said early-career staff were affected more than advanced-career staff, against 9% who said the reverse. A similar pattern shows up by skill level: 45% said low-skilled staff were hit harder, while 42% of employers reporting AI-related increases said high-skilled workers benefited more. The OECD is careful to note that only 1.7% of all AI adopters report the early-career pattern, so this is an early signal, not a wave.",
+    "The survey is about AI at work in general, not agents specifically. But the vendors are now pointing agents straight at routine work. On December 9 Google expanded its Gemini agent for business globally, including specialized coworker agents it calls minis that handle repeatable tasks with no custom code. Repeatable tasks are exactly where junior staff usually start. When those tasks go to agents, the effect will not show up as a layoff. It will show up as a requisition that never gets opened.",
+    "Entry-level work is how people learn the systems they will later be trusted to run: reading logs, working tickets, running access reviews, walking through a recovery test. Agent output still needs a human who understands the system well enough to know when it is wrong. Segregation of duties, audit sign-off and disaster recovery all depend on having enough people with that knowledge. If nobody new learns it, the control environment slowly thins out even while the agents look productive.",
+    "My practical takeaway is to treat the talent pipeline as part of the agent business case. When an agent takes over a block of routine work, record which roles used to do it and how people will now learn those skills. Keep juniors in the loop as reviewers of agent output rather than removing them from it. The OECD itself recommends keeping pathways open for early-career workers, for example through apprenticeships for white-collar roles. That is good labor policy, and it is also good succession planning for every system we expect agents to touch."
+  ],
+  "sources": [
+    {
+      "title": "OECD - The employment impact of AI: Evidence from the 2026 OECD AI Surveys of Employers and Workers",
+      "url": "https://www.oecd.org/en/publications/the-employment-impact-of-ai_2d7de510-en/full-report.html"
+    },
+    {
+      "title": "BERI - OECD survey finds AI cuts often come through hiring freezes",
+      "url": "https://www.beri.net/article/oecd-2026-ai-surveys-employers-workers-11-percent-cut-headcount-39-percent-grew-hiring-freezes-early-career-47-percent-junior-pipeline-workforce-plan"
+    },
+    {
+      "title": "PYMNTS - Google challenges enterprise software rivals with global AI agent rollout",
+      "url": "https://www.pymnts.com/news/artificial-intelligence/2026/google-challenges-enterprise-software-rivals-with-global-ai-agent-rollout/"
+    }
+  ]
+}

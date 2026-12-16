@@ -1,0 +1,28 @@
+{
+  "slug": "2026-12-16-managed-ai-agent-services-risk-cannot-be-outsourced",
+  "date": "2026-12-16",
+  "title": "Managed AI agent services move the work, not the risk",
+  "summary": "The Five Eyes cyber agencies updated their agentic AI guidance on 11 December. The new section on managed AI providers is blunt: the provider becomes a security-critical dependency, and the risks of using its agents stay with you.",
+  "content": [
+    "On 11 December, the Australian Cyber Security Centre announced an update to the joint guidance Careful adoption of agentic AI services, written with CISA, the NSA and the cyber agencies of Canada, New Zealand and the UK. The update explains the harness, the layer that controls, monitors and constrains an agent, and expands the advice on governance, monitoring, identity and access, and managed AI services. The managed services part deserves the most attention.",
+    "Most companies will not build their own agent stack. They will buy it as a service. The guidance notes that a managed provider may run the model, the harness, agent memory, connectors and the supporting infrastructure, and that the provider then becomes another security-critical dependency. Its conclusion is one line I expect auditors to quote: these risks cannot be outsourced. You can hand over operation of the agent. You still own what it does with your data and your systems.",
+    "Adoption makes this urgent. Zapier's 2026 survey of 513 US enterprise leaders found that 71% say their organizations have AI agents in production, up from 40% a year earlier. The most cited barrier was data privacy, security and regulatory compliance risk, at 27%. That concern does not shrink when a vendor runs the agent. It moves into the contract and the vendor review.",
+    "The guidance gives a practical list of what to settle with a provider: how it stores, retains and processes your data, which sub-processors it uses, cross-border transfers, whether your data trains models, data residency, auditability, incident notification, and notice of material changes. Most important, it asks you to work out which controls the provider implements and which ones you must configure yourself. That split is where gaps tend to hide.",
+    "The identity and logging advice should shape those conversations. The agencies want each agent to be a distinct principal with its own credentials, short-lived and task-scoped access issued by the harness, authorization checked on every request, and no ability for an agent to change its own privileges. They want logs that show what the agent saw, attempted and was allowed to do, with agents unable to write to those logs. If the provider runs the harness, you need contractual access to that evidence.",
+    "My takeaway from a compliance seat: treat a managed agent service like any critical third party, then go further. Build a responsibility matrix for every control in the guidance, mark each one provider or customer, and get the provider to sign it. Confirm you can pull the agent logs during an incident without opening a ticket and waiting. If a control has no owner on that matrix, assume nobody is doing it."
+  ],
+  "sources": [
+    {
+      "title": "Australian Cyber Security Centre - Updated joint guidance on careful adoption of agentic AI services",
+      "url": "https://www.cyber.gov.au/news/updated-joint-guidance-on-careful-adoption-of-agentic-ai-services"
+    },
+    {
+      "title": "ASD's ACSC, CISA, NSA and partners - Careful adoption of agentic AI services (PDF)",
+      "url": "https://www.cyber.gov.au/sites/default/files/2026-11/Careful%20adoption%20of%20agentic%20AI%20services.pdf"
+    },
+    {
+      "title": "Zapier - AI agents survey: enterprise adoption in 2026",
+      "url": "https://zapier.com/blog/ai-agents-survey/"
+    }
+  ]
+}

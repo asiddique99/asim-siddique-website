@@ -1,0 +1,27 @@
+{
+  "slug": "2026-12-15-checking-agent-work-is-a-cost-to-plan-for",
+  "date": "2026-12-15",
+  "title": "Checking an AI agent's work is a cost you have to plan for",
+  "summary": "EY's 2026 Work Reimagined study finds 58% of employees expect checking AI agents' work to take more effort than doing it themselves. If review is not designed into the workflow, the business case for agents is overstated.",
+  "content": [
+    "EY released its 2026 Work Reimagined study on December 9. It surveyed 21,500 employees in more than 70 countries and 19 sectors in August and September 2026. AI use at work is now close to universal: 95% of employees use it, up from 75% in 2024, and daily use rose from 23% to 68%. The number that caught my attention was different. 58% of employees believe that checking AI agents' work will take more effort than doing the work themselves.",
+    "That figure is easy to dismiss as resistance to change, but the rest of the study points to a structural cause. Only 35% of employees have seen their workflows redesigned around AI, and 63% say their organization still needs to change how work gets done to get the full value. Fewer than half, 46%, understand their organization's AI vision and strategy. When an agent is added on top of an unchanged process, the person who used to do the task now does the task's review, often with less context than before. The Register also pointed out that EY sells workflow redesign, which is a fair caveat to keep in mind.",
+    "Zapier's 2026 survey of 513 US enterprise leaders shows the other side. Only 30% of leaders at organizations using agents say their agents complete more than 60% of assigned tasks without human intervention. Where more than half of an organization's agents run inside broader automated workflows, that rises to 77%. Where half or fewer do, it falls to 8%. Autonomy, in other words, follows process design, not the agent alone. Accuracy, reliability and errors were the main barrier for 24% of leaders, second only to privacy, security and compliance risk at 27%.",
+    "From a compliance and operations view, I do not want less review. Human checkpoints are often the control that makes an agent acceptable to an auditor in the first place. What I want is review that is designed, not improvised. That means deciding which agent actions need approval, what the reviewer actually checks, what evidence the agent must show with its output, and how long a review should take. Then measure it. If review time is not counted, the ROI case for an agent is overstated on paper.",
+    "One more finding deserves attention. Among the employees EY calls AI-confident, 85% report at least one risky AI behavior in the past year, such as using a personal AI account for work. Confident users route around friction. If checking an agent's output is painful, some people will skip the approved agent and use whatever is faster. A review process that is light, clear and logged is also a shadow-AI control."
+  ],
+  "sources": [
+    {
+      "title": "EY - EY study finds AI is everywhere, but value is lost where work hasn't been redesigned",
+      "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned"
+    },
+    {
+      "title": "The Register - Most workers say babysitting AI agents is more hassle than just doing the job",
+      "url": "https://www.theregister.com/a/5315621"
+    },
+    {
+      "title": "Zapier - State of agentic AI adoption survey 2026",
+      "url": "https://zapier.com/blog/ai-agents-survey/"
+    }
+  ]
+}

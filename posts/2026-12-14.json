@@ -1,0 +1,28 @@
+{
+  "slug": "2026-12-14-insurers-must-govern-ai-agents-calling-in-not-just-their-own",
+  "date": "2026-12-14",
+  "title": "Insurers must govern the AI agents calling in, not just their own",
+  "summary": "A Geneva Association survey finds six in ten insurers running or scaling agentic AI with human checkpoints. Meanwhile provider agents are already phoning health plans, and plans are handling that traffic unevenly.",
+  "content": [
+    "Most of what I read about agent adoption in insurance is about the agents an insurer builds for itself. A new Geneva Association report, published December 10, gives a good picture of that side. In a survey of 53 insurers and reinsurers, fielded from May to August 2026, about six in ten run agentic AI in production (43%) or are scaling it (17%). Two-thirds of those at least piloting report positive returns, and more than 80% see some productivity benefit.",
+    "The control picture is cautious, which I think is right. For 71% of adopters, even their most autonomous use case still needs human approval at set checkpoints, and every insurer that is scaling agents uses human-in-the-loop checkpoints. Most have an oversight body, a governance policy and pre-deployment testing. Automated controls such as guardrails, real-time monitoring and incident reporting are only emerging, and 93% of adopters rate data privacy and cybersecurity as a high or critical risk.",
+    "The other side gets less attention: agents that are not yours, calling in. Pindrop, which sells caller-detection tools, points out that providers are now using AI agents to phone health plans about prior authorizations and claims. Google's Gemini for Healthcare launched in November with a plugin that hands prior authorization status checks to an Infinitus agent, and SuperDial says it has completed more than 10 million AI-powered calls. Pindrop's own data shows non-live call rates in healthcare rose 6.8 times from the end of 2025 to the end of 2026, against 1.9 times across all industries.",
+    "The reason is simple. CAQH figures cited in the same piece show only 40% of prior authorizations are fully electronic, so the phone is still the fallback. Payers are reacting unevenly. Vendors report plans that limit questions per call, hang up on AI voices or refuse agents entirely. Accepting every agent call invites fraud with stolen details and a good script; refusing all of them just pushes the work back onto provider staff.",
+    "From a security and compliance seat, I would treat inbound agents as a new identity class, the same way we treat service accounts. First, measure how much of your call and portal traffic is machine-driven and what it is asking for. Second, decide by intent which requests an agent may complete, which must be challenged and which go to a person. Third, require the same member and provider verification an agent would face if it were human, and log that it was an agent so an auditor can tell later.",
+    "The Geneva Association data says insurers are careful with their own agents. The same discipline needs to apply at the front door, before the volume decides the policy for us."
+  ],
+  "sources": [
+    {
+      "title": "Geneva Association - Navigating Agentic AI Adoption in Insurance",
+      "url": "https://www.genevaassociation.org/publication/digital-ai-transformation/navigating-agentic-ai-adoption-insurance"
+    },
+    {
+      "title": "Reinsurance News - Agentic AI adoption gathers pace across insurance sector, Geneva Association reports",
+      "url": "https://www.reinsurancene.ws/agentic-ai-adoption-gathers-pace-across-insurance-sector-geneva-association-reports/"
+    },
+    {
+      "title": "Pindrop - Provider AI Agents Are Calling Health Plans",
+      "url": "https://www.pindrop.com/resources/article/health-plans-provider-agents"
+    }
+  ]
+}

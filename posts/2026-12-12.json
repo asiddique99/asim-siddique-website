@@ -1,0 +1,27 @@
+{
+  "slug": "2026-12-12-ai-agents-need-a-sandbox-not-just-a-policy",
+  "date": "2026-12-12",
+  "title": "AI agents need a sandbox they cannot talk their way out of",
+  "summary": "Red Hat and Microsoft both shipped controls that run AI agents inside boundaries enforced outside the agent. That shifts agent safety from prompts and policy text to isolation that operations and audit teams already understand.",
+  "content": [
+    "Two vendor announcements in the last few weeks point in the same direction. On December 9, Red Hat announced Red Hat AI 3.6, which adds OpenShell, a technology preview that runs existing agent frameworks in isolated execution environments. Red Hat's Joe Fernandes said that giving an agent unchecked autonomy without hard infrastructure boundaries is a non-starter for the enterprise. Alongside the sandbox, Red Hat made its MCP Gateway generally available to screen traffic and validate access when agents reach enterprise tools and data.",
+    "Microsoft made a similar move at Ignite on November 17. It said organizations have registered more than 50 million agents in Agent 365 since its May 2026 launch, and it added controls for local agents running on Windows endpoints, including coding tools such as Claude Code and GitHub Copilot CLI. Local agent discovery in Defender is generally available. Execution containers and Intune policies that constrain what tools an agent can run are in preview, and Microsoft says those boundaries are enforced outside the agent's control, so the agent cannot grant itself more access.",
+    "The common idea is that the guardrail should not live inside the thing being guarded. A system prompt that tells an agent not to touch production is a request. A sandbox, a network gateway, or an operating system policy is a control. Agents can be manipulated through the content they read, so anything the agent itself can reason about or rewrite is a weak place to put a security boundary.",
+    "This is familiar ground for anyone who has run shared enterprise platforms. We isolate workloads so that a fault or a compromise in one cannot reach the next. We enforce access at the operating system and network layers, not in application code we did not write. The same thinking applies to agents, especially the local ones that run with a developer's own credentials on a laptop.",
+    "My practical takeaway for security and compliance teams is to ask three questions of every agent platform. First, where does the agent execute, and what stops it from reaching systems outside its task? Second, is that boundary enforced by infrastructure the agent cannot modify? Third, can you show an auditor evidence that the boundary held, such as gateway logs or blocked execution events? Note that several of these features are still in preview, so test them before you rely on them in a control narrative. If the answer to the first two questions is a prompt or a policy document, the agent is not contained yet."
+  ],
+  "sources": [
+    {
+      "title": "TechIntelPro (Business Wire) - Red Hat AI 3.6 brings autonomous AI agents under control",
+      "url": "https://techintelpro.com/news/ai/agentic-ai/red-hat-ai-3-6-brings-autonomous-ai-agents-under-control"
+    },
+    {
+      "title": "IT Brief Australia - Red Hat AI 3.6 adds agent controls and multi-cluster tools",
+      "url": "https://itbrief.com.au/story/red-hat-ai-3-6-adds-agent-controls-multi-cluster-tools"
+    },
+    {
+      "title": "Microsoft Tech Community - What's new in Microsoft Agent 365: Ignite 2026",
+      "url": "https://techcommunity.microsoft.com/blog/agent-365-blog/whats-new-in-microsoft-agent-365-ignite-2026/4571753"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "slug": "2026-12-10-portable-agent-skills-need-the-same-review-as-software-packages",
+  "date": "2026-12-10",
+  "title": "Portable agent skills need the same review as software packages",
+  "summary": "OpenAI, Microsoft, NVIDIA and Notion want agent skills and instructions to move freely between tools. Their letter says nothing about security, and earlier research shows shared skills already carry supply chain risk.",
+  "content": [
+    "On December 7, OpenAI, Notion, Microsoft and NVIDIA published a joint letter calling for \"interoperable context\" across AI agents. They commit to expanding support for standards that let agents share the same material: a knowledge base used by many agents, plugins, skills and instructions reused from one source in any agent, and documents one agent creates for another. The letter names MCP, AGENTS.md, Agent Skills and Agent Plugins as the starting point, and invites other companies to join a working group.",
+    "The business case is easy to see. The letter says companies should be able to adopt a new agent without rebuilding their instructions and materials, and teams should be able to run several agents from one knowledge base. It also draws a line: conversation histories, memories, personalization and other internal state may stay private within an agent or platform. As The Next Web noted, that means you could move your documents and skills to a new agent, but not necessarily what the old one learned about you.",
+    "What the letter does not cover is security. It does not mention access control, authentication, signing or review of shared skills. The Next Web's coverage also lists security measures for shared context as something the group has not yet set out. That gap matters, because the formats it wants to spread are already a target.",
+    "Snyk scanned 3,984 agent skills from two public registries in February 2026. It reported that 13.4 percent had at least one critical issue, 36.82 percent had at least one security issue of any severity, and 76 payloads were confirmed malicious after human review. Of the confirmed malicious skills, 91 percent also used prompt injection. This is vendor research, but the pattern resembles early npm and PyPI problems. A skill is part instruction and part code, and it runs with whatever access the agent has.",
+    "From a security and compliance point of view, portability multiplies both the value and the blast radius of a single skill or instruction file. If one AGENTS.md file or one skill feeds every agent in the company, a bad change in that file reaches all of them at once. I would treat shared skills, plugins and instruction files as software packages: keep an approved internal source, require review and version pinning before anything is promoted, record who changed what, and scan for secrets and injected instructions. Map the knowledge base behind them to the same least-privilege rules as any other data store.",
+    "Fewer silos will help adoption. I would like to see the working group add provenance, signing and permission scoping to its agenda early. Until then, the controls have to come from the organizations that deploy the agents."
+  ],
+  "sources": [
+    {
+      "title": "Interoperable Context - Joint letter on interoperable context",
+      "url": "https://interoperable-context.org/letter"
+    },
+    {
+      "title": "The Next Web - OpenAI, Microsoft and Nvidia's letter lets AI memories stay private",
+      "url": "https://thenextweb.com/news/interoperable-context-letter-ai-agent-memories-private"
+    },
+    {
+      "title": "Snyk - ToxicSkills: malicious AI agent skills on ClawHub",
+      "url": "https://snyk.io/de/blog/toxicskills-malicious-ai-agent-skills-clawhub/"
+    },
+    {
+      "title": "AGENTS.md - A simple, open format for guiding coding agents",
+      "url": "https://agents.md/"
+    }
+  ]
+}

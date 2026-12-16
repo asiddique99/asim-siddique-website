@@ -1,0 +1,24 @@
+{
+  "slug": "2026-12-09-agent-confidence-is-not-an-incident-plan",
+  "date": "2026-12-09",
+  "title": "Most firms trust their AI agents. Few have an incident plan for them",
+  "summary": "New HPE research finds 93% of organizations are confident they can handle unintended AI behavior, but only 38% have incident-response procedures in place. Confidence is not a runbook.",
+  "content": [
+    "HPE published research today that puts a number on something I have been worried about for a while. In a survey of 2,450 senior IT decision-makers, conducted by Sapio Research in September 2026, 82% of enterprises said they are piloting or deploying agentic AI. That is up from 48% in last year's study. Agents have moved from experiment to normal workload in about a year.",
+    "The finding that stopped me was in the control section. 93% of respondents said they are confident they can detect, respond to and recover from unintended AI behavior, and 80% said they have sufficient visibility and control. Yet only 38% have incident-response procedures in place. That is a large gap between how prepared people feel and what is actually written down and tested.",
+    "The gap matters more as agents get more room to act. According to the same research, 21% of organizations already permit autonomous actions in production workflows, and 10% permit fully autonomous decision-making in select workflows. When an agent can change a record, open a ticket or move money without a human approving each step, the time to notice and contain a bad action becomes the main control. Confidence does not shorten that time. A practiced procedure does.",
+    "The economics numbers point the same way. 60% of respondents report measurable business value from AI, but only 20% have end-to-end visibility into how cost, usage and value relate. Just 6% report shared accountability for AI-driven outcomes across business and technology. If nobody clearly owns the outcome, it is hard to say who gets paged when an agent misbehaves at 2 a.m.",
+    "None of this needs a new framework. NIST SP 800-61 Revision 3, published in April 2025, already folds incident response into the broader risk management work described in the Cybersecurity Framework 2.0: prepare, detect, respond and recover. The practical work is to make AI agents a named asset class inside the plan you already have.",
+    "From a security and compliance point of view, I would start with a few concrete items. Give every production agent an owner and an inventory entry. Define what counts as an agent incident, including actions that were technically authorized but wrong. Write the containment steps: how to pause the agent, revoke its credentials and roll back what it changed. Make sure its actions are logged well enough to reconstruct what happened. Then run a tabletop exercise. If your organization is part of the 93% that feels ready, that exercise is the cheapest way to find out whether it is part of the 38% that actually is."
+  ],
+  "sources": [
+    {
+      "title": "Business Wire via FinancialContent - HPE Research Highlights Agentic AI Deployment Is Moving Faster Than Enterprise Readiness",
+      "url": "https://www.financialcontent.com/article/bizwire-2026-12-9-hpe-research-highlights-agentic-ai-deployment-is-moving-faster-than-enterprise-readiness"
+    },
+    {
+      "title": "NIST - SP 800-61 Rev. 3: Incident Response Recommendations and Considerations for Cybersecurity Risk Management",
+      "url": "https://csrc.nist.gov/pubs/sp/800/61/r3/final"
+    }
+  ]
+}
