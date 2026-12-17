@@ -1,0 +1,24 @@
+{
+  "slug": "2026-12-17-ai-agent-control-is-a-claim-until-you-can-prove-it",
+  "date": "2026-12-17",
+  "title": "AI agent control is a claim until you can prove it",
+  "summary": "Two December surveys show leaders feel confident about controlling AI agents, yet many cannot show the basic controls behind that confidence. Here is how I would turn that confidence into evidence.",
+  "content": [
+    "Two surveys published this month point to the same gap in AI agent adoption. Leaders say they have their agents under control, but when asked about specific controls, a large share cannot confirm they have them. In my line of work, a control you cannot demonstrate to an auditor is not a control yet. It is an intention.",
+    "HPE surveyed 2,450 senior IT decision-makers across North America, Europe and APAC in September. It found 82% are piloting or deploying agentic AI and 21% let autonomous actions run inside production workflows. Confidence is high: 93% say they can detect, respond to and recover from unintended AI behavior, and 80% report sufficient visibility and control. Yet only 38% have incident-response procedures in place, and only 6% report shared accountability for AI-driven outcomes across business and technology.",
+    "Ory's research, a smaller vendor survey of 101 North American CIOs, CTOs, CISOs and security leaders, gets more specific. It found 81% delayed or held back agents from production over the past year because of security or compliance concerns. 47% give agents permissions equal to or broader than the people they support. Ory tested five capabilities: identify the agent, trace whose authority it used, explain why an action was authorized, reconstruct what it did, and stop it or revoke its access immediately. Among leaders who said their agents were under control, 52% could not confirm all five.",
+    "Ownership is another weak point in the Ory data. Only 2% named the identity and access management team as the primary owner of agent security, even though 47% ranked identity and access as the most important layer of defense. When the team that runs access reviews does not own agent access, agents tend to fall outside those reviews.",
+    "My practical takeaway is to treat those five capabilities as test cases, not survey answers. Pick one production agent and run the drill. Can you name its identity in the logs? Can you show which person or service delegated authority to it? Can you rebuild a full action sequence from records alone? Can you revoke its access mid-task and confirm it stopped? Record the results the way you would for any other control test, with evidence attached.",
+    "Then fix the scope. Ory recommends scoped, short-lived tokens through OAuth 2.0 and OIDC token exchange instead of static API keys or inherited human sessions, plus explicit delegation chains and a kill switch. That is least privilege applied to a new kind of account. Write the incident-response procedure HPE found most organizations lack, and name an owner for it. Confidence should come after the test passes, not before."
+  ],
+  "sources": [
+    {
+      "title": "HPE - HPE research highlights agentic AI deployment is moving faster than enterprise readiness",
+      "url": "https://www.hpe.com/us/en/newsroom/press-release/2026/12/hpe-research-highlights-agentic-ai-deployment-is-moving-faster-than-enterprise-readiness.html"
+    },
+    {
+      "title": "Ory - 81% of organizations delayed AI agent deployments over security or compliance concerns",
+      "url": "https://www.ory.com/blog/ory-research-ai-agents-delayed-over-security-compliance-concerns"
+    }
+  ]
+}
