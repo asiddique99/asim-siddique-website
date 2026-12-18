@@ -1,0 +1,28 @@
+{
+  "slug": "2026-12-18-ai-agent-features-arrive-switched-on",
+  "date": "2026-12-18",
+  "title": "AI agent features now arrive switched on, so watch the vendor defaults",
+  "summary": "In one week Google turned on an agent coding platform by default for Workspace, Microsoft set a deadline after which Copilot Studio agent blocking drops to audit mode, and another default flips in January. Vendor defaults now need change control.",
+  "content": [
+    "Most of the AI agent risk I read about comes from agents a company chose to build. This week was a reminder that a growing share comes from settings a vendor changes for you. Three admin notices landed close together, and each one changes what agents can do in a tenant unless someone acts.",
+    "On December 15, Google said eligible Workspace customers can now use Antigravity, its agentic development platform, with their regular Workspace accounts and no separate Google Cloud project. Access is on by default for eligible Business and Enterprise editions. Paid billing is off by default, and admins can turn access off per organizational unit or group in the Admin console. Google also says full Google Cloud terms and additional enterprise compliance controls are coming soon, which means the tool is live before those controls are.",
+    "Microsoft's notice runs the other way. Its Defender documentation says the existing onboarding for real-time protection of Copilot Studio agents retires on December 23, 2026, and blocking settings will not migrate. Admins have to disable the old onboarding and re-create their blocking rules before that date. After it, agents without an enabled blocking rule run in audit mode: you still get alerts, but suspicious actions are not stopped. The feature is in preview and currently evaluates tool invocations only.",
+    "A third change is due January 21. According to a December roundup by Hello Growth, Microsoft will select \"All users\" for a new setting on AI providers operating as Microsoft subprocessors in tenants that have not configured it, making Grok models available in Microsoft 365 Copilot once usage-based billing is set up. The roundup says EU and EFTA tenants stay off for now.",
+    "From a compliance point of view, these are configuration changes to production systems, and they should be treated that way. The NIST and CIS baselines I work with assume the organization decides its own configuration. A vendor default that grants a new agent capability, or a migration that silently weakens a control from block to alert, breaks that assumption without a change ticket.",
+    "The practical step is simple and a little tedious. Assign someone to read the Google Workspace Updates blog and the Microsoft 365 Message Center every week, and route any item that adds agent access, adds a model provider, or changes a security control into normal change management with an owner and a date. Check the Copilot Studio blocking rules before December 23. Decide on Antigravity access by organizational unit now rather than after usage shows up. Then add a post-change test that proves the control still blocks, because an alert-only control looks the same on a dashboard until something gets through."
+  ],
+  "sources": [
+    {
+      "title": "Google Workspace Updates - Simplify and manage Google Antigravity usage for Google Workspace accounts and explore Google AI in the new AI discovery hub",
+      "url": "https://workspaceupdates.googleblog.com/2026/12/simplify-and-manage-google-antigravity-usage-for-Google-Workspace-accounts-and-explore-Google-AI-in-the-new-AI-discovery-hub.html"
+    },
+    {
+      "title": "Microsoft Learn - Protect AI agents in real time using Microsoft Defender",
+      "url": "https://learn.microsoft.com/en-us/defender-xdr/security-for-ai/ai-agent-real-time-protection"
+    },
+    {
+      "title": "Hello Growth - AI news December 2026: what it means for your business",
+      "url": "https://hellogrowth.ai/en/blog/ai-news-december-2026"
+    }
+  ]
+}
