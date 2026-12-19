@@ -1,0 +1,28 @@
+{
+  "slug": "2026-12-19-nydfs-asks-banks-to-tell-agents-from-humans",
+  "date": "2026-12-19",
+  "title": "New York asks financial firms to tell AI agents apart from customers",
+  "summary": "NYDFS has opened a request for information on consumer-facing AI agents, with responses due February 16, 2027. Its questions on agent identity, consent evidence and vendor monitoring read like a preview of the next audit.",
+  "content": [
+    "On December 3, the New York State Department of Financial Services issued a request for information on consumer-facing agentic AI. It is addressed to regulated entities and other interested parties, including AI developers and fintech firms, and responses are due February 16, 2027. DFS says it will use what it learns to inform future policy. An RFI is not a rule, but questions like these often shape what examiners ask later.",
+    "The RFI defines an agent as a system that takes a consumer's instructions and uses tools to carry them out with minimal or no human involvement, such as placing a trade or completing a checkout with a stored credential. Its 26 questions are grouped into four areas: use cases and risks, data use and training, agent actions and controls, and cybersecurity. The largest block, questions 11 through 21, covers agent actions.",
+    "That block asks the hard operational questions. How does a firm tell agent activity from human activity? How does it document an agent's reasoning? How does it confirm and preserve evidence that the consumer actually authorized what the agent did? How does it stop prompt injection and steering toward sponsored products, and how does it monitor agents run by customers and vendors, not just its own? According to Davis Polk's summary, the RFI also asks whether \"know your agent\" tools that record an agent's identity and the consumer's instructions produce reliable evidence of consent.",
+    "DFS also flags a pattern worth noticing. Its letter says some institutions are updating consumer policies in ways that seek to place the risk of harm on consumers, and Davis Polk notes it cites a major bank requiring customers to show they revoked an agent's authority. Cooley's analysis points out that agent activity may complicate fraud monitoring, and that it is still unclear how responsibility will be divided among developers, intermediaries and financial institutions.",
+    "From a security and compliance seat, these are logging and access questions before they are AI questions. If an agent session and a customer session look identical in your authentication logs, you cannot answer the first question in the RFI. I would check three things now. First, can you tag sessions and transactions as agent-initiated at the point of entry? Second, do you retain the consent record, meaning who granted the agent which authority, when, and how it was revoked, for as long as you retain the transaction? Third, does your third-party risk process cover the agents your vendors run on your behalf?",
+    "Cooley suggests institutions use the RFI questions as a self-assessment of data governance, transaction authorization, recordkeeping and vendor monitoring. That is worth doing whether or not a firm responds. The deadline is two months away, and the gaps it would expose take longer than that to close."
+  ],
+  "sources": [
+    {
+      "title": "NYDFS - DFS Acting Superintendent Asrow Seeks Information on the Use and Oversight of Agentic AI in Financial Services",
+      "url": "https://www.dfs.ny.gov/reports_and_publications/press_releases/pr20261203"
+    },
+    {
+      "title": "Davis Polk - NYDFS requests industry comment on consumer-facing agentic AI",
+      "url": "https://www.davispolk.com/insights/client-update/nydfs-requests-industry-comment-consumer-facing-agentic-ai"
+    },
+    {
+      "title": "Cooley - NYDFS Seeks Input on Consumer-Facing Agentic AI",
+      "url": "https://finsights.cooley.com/nydfs-seeks-input-on-consumer-facing-agentic-ai/"
+    }
+  ]
+}
