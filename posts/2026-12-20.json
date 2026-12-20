@@ -1,0 +1,28 @@
+{
+  "slug": "2026-12-20-agents-now-do-most-enterprise-ai-work",
+  "date": "2026-12-20",
+  "title": "Agents now do most enterprise AI work, so review what they can reach",
+  "summary": "OpenAI says agents produced 76% of its enterprise customers' AI output in November. When delegation becomes the default, unused agent permissions and unowned capabilities become an access review problem.",
+  "content": [
+    "On December 15, OpenAI published an update to its Enterprise Signals data. Agentic products, which it defines as Codex, ChatGPT Work and Dots, generated 76% of output tokens across its enterprise customers in November 2026. Six months earlier the share was 38%, and a year earlier it was 3%, all from Codex. Every industry it studied was above half, ranging from 62% in finance and insurance to 82% in manufacturing.",
+    "These numbers need careful reading. They cover one vendor's customers, and OpenAI says it uses product type as a proxy for how people use AI. Tokens measure volume, not value. OpenAI also revised how it calculates the gap between heavy and typical users. Even so, the direction is clear: in these organizations, the main way people use AI has moved from asking questions to handing off work.",
+    "The gap between firms is widening. OpenAI ranks customers by output tokens per active user. Its top 10%, which it calls frontier firms, generated 8.1 times as much as the middle group in November, up from 4.9 times in May. Frontier firms also use more of the capabilities that let agents act. As reported by Unite.AI, regular use of browser or computer tools was 15% at frontier firms against 2% at typical firms, plugins 23% against 6%, skills 42% against 16%, and scheduled tasks 10% against 5%.",
+    "From a security and compliance point of view, one detail stood out to me. According to the same report, more than 30% of weekly active users in each measured category had permission to connect a plugin but had not done so. A vendor reads that as untapped adoption. An access reviewer reads it as standing entitlements with no recorded use. Both readings can be true, and the second one is what an auditor will ask about.",
+    "OpenAI's own recommendations point the same way. It says to build governance and security in from the start, to define what agents can do on their own and which actions need human approval, to give each agent a distinct identity with access limited to what it needs, and to monitor activity so teams can intervene.",
+    "My practical takeaway is to treat agent capabilities like any other privileged entitlement before pushing for wider use. Inventory which ones are enabled, such as browser control, plugins and scheduled tasks, and who holds them. Give each a named owner and a review date. Remove grants that go unused, and log agent actions separately from chat so the record shows what was delegated and to whom."
+  ],
+  "sources": [
+    {
+      "title": "OpenAI - AI use is accelerating. So is the gap between companies.",
+      "url": "https://openai.com/index/enterprise-ai-in-2027/"
+    },
+    {
+      "title": "Unite.AI - OpenAI reports enterprise AI usage gap widening as agent use grows",
+      "url": "https://www.unite.ai/openai-reports-enterprise-ai-usage-gap-widening-as-agent-use-grows/"
+    },
+    {
+      "title": "PPC Land - OpenAI says agents, not chat, now make 76% of its enterprise AI output",
+      "url": "https://ppc.land/openai-says-agents-not-chat-now-make-76-of-its-enterprise-ai-output/"
+    }
+  ]
+}
