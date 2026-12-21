@@ -1,0 +1,28 @@
+{
+  "slug": "2026-12-21-agents-that-fix-infrastructure-need-change-control",
+  "date": "2026-12-21",
+  "title": "AI agents that fix infrastructure still need change control",
+  "summary": "Gartner expects most enterprises to use agentic AI in IT infrastructure operations by 2029, yet few agents act on their own today. The step from advising to acting is where change control has to come along.",
+  "content": [
+    "Gartner published a survey on December 8 of 298 senior infrastructure and operations (I&O) and AI strategy leaders. It found that 35% of organizations restrict AI to a few specific production areas, which Gartner reads as being stuck in the pilot phase. The firm also predicts that by 2029, 70% of enterprises will deploy agentic AI as part of IT infrastructure operations, up from under 5% in 2025. Its analyst Mark Margevicius said many firms think they have an AI problem when they really have an operating model problem.",
+    "The numbers on what agents actually do in operations today are smaller than the headlines suggest. In a Cisco and Omdia survey of 1,000 IT and network operations leaders, reported by TechTarget in October, 18% use agentic AI for remediation actions and 36% expect to within 24 months. The same survey found 56% favor human approval before AI acts, while 24% favor full autonomy. A December review of agentic network operations by Hardware Nation adds a useful caution: the headline figure of 51% using agents in production includes agents that only give advice, and public evidence of autonomous repairs is still limited.",
+    "So most agents in operations are advisers today. They triage alerts, gather logs and suggest a cause. That is a reasonable place to start, because a wrong suggestion costs a person some time, while a wrong action costs an outage.",
+    "The move from advising to acting is the moment that matters for security and compliance. An agent that restarts a device or changes a configuration is making a production change. In my world, production changes go through change management, follow segregation of duties, and leave an audit trail. I see no reason an agent should be exempt. One CIO quoted by TechTarget made the same point: if QA criteria can be defined well enough for a person, they can be defined for an agent.",
+    "Here is the practical version I would ask for before any agent gets write access to infrastructure. Keep investigations read-only, limited to named devices and commands. Grant change rights one operation at a time, for a short window, scoped to a specific system. Agree on rollback criteria and keep out-of-band access ready before the change runs. Log every action under the agent's own identity, tied to a change record, so an auditor can see who or what changed what and why.",
+    "Gartner's own advice to I&O leaders is to define when humans must intervene and how accountability is kept. That is change control written for a new kind of operator. The organizations that get out of the pilot phase will be the ones that extend controls they already trust, rather than inventing exceptions for agents."
+  ],
+  "sources": [
+    {
+      "title": "Gartner - Gartner Says 35% of Organizations Remain Locked in the AI Pilot Phase",
+      "url": "https://www.gartner.com/en/newsroom/press-releases/2026-12-08-gartner-says-35-percent-of-organizations-remain-locked-in-the-ai-pilot-phase"
+    },
+    {
+      "title": "TechTarget - Agentic network operations set to surge amid AI tsunami",
+      "url": "https://www.techtarget.com/news/agentic-network-operations-set-to-surge-amid-ai-tsunami/872951/"
+    },
+    {
+      "title": "Hardware Nation - The State of Agentic NetOps in 2026",
+      "url": "https://hardwarenation.com/resources/blog/the-state-of-agentic-netops-in-2026/"
+    }
+  ]
+}
