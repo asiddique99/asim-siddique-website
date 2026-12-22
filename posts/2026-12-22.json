@@ -1,0 +1,27 @@
+{
+  "slug": "2026-12-22-nist-agent-controls-are-coming-start-the-inventory-now",
+  "date": "2026-12-22",
+  "title": "NIST's agent controls arrive in 2027, so start the inventory now",
+  "summary": "NIST released a rewrite of its AI risk framework and the first SP 800-53 control overlays this month. The agent volume is not due until 2027. Here is what I would do with AI agents in the meantime.",
+  "content": [
+    "Two NIST drafts came out on December 9 and 10 that matter for anyone running AI agents inside a regulated shop. Neither one gives us agent-specific controls yet. Together they show where the audit questions are heading, and they give us about a year to get ready.",
+    "The first is a draft of the risk management framework that replaces the 2023 AI RMF 1.0. NIST now calls it the Super Intelligence Risk Management Framework 2.0, because a September 2026 executive order directs the agency to use \"super intelligence\" in place of \"artificial intelligence\" in its communications. The name is new, but the structure is not. It keeps four core functions and 72 subcategories, and NIST says it is backward-compatible with version 1.0. What it adds is a focus on newer architectures, including agentic and generative systems, plus clearer descriptions of organizational roles. Comments are due February 8, 2027.",
+    "The second is more concrete. NIST IR 8605 sets out a method for building SP 800-53 control overlays for these systems, and IR 8605A applies it to predictive systems. Each overlay adjusts organization-defined parameters in existing 800-53 controls and explains how each control addresses the specific risks. Volumes for generative and agentic systems are planned for 2027. Comments on both drafts close February 12.",
+    "For those of us who live in 800-53, this is the part to watch. An overlay is something an assessor can test against. Once the agentic volume lands, I expect it to become the reference for questions about how an agent is identified, what it can reach and how its actions are logged. Gartner's survey of 697 AI leaders, published December 14, suggests many organizations are not ready even for the general questions. It found 92% use AI in at least one business process, but only 41% have a formal AI governance framework, and 44% named a shortage of qualified governance people as their top barrier.",
+    "My practical takeaway is to use the gap year. Build an inventory of every agent, its owner, the identity it runs under and the systems it can touch. Map each one to the 800-53 controls you already assess, especially access control, audit and accountability, and configuration management. Read IR 8605's method now, because the agentic volume will follow the same steps. If you have views on how the overlays should handle agents, the comment window is open, and practitioners who run these controls every day should be in it."
+  ],
+  "sources": [
+    {
+      "title": "NIST - NIST Drafts Updated Super Intelligence Risk Management Framework, Seeks Public Comment",
+      "url": "https://www.nist.gov/node/1914251"
+    },
+    {
+      "title": "NIST CSRC - NIST IR 8605 initial public draft series released for comments",
+      "url": "https://csrc.nist.gov/News/2026/nist-ir-8605-ipd-series-released-for-comments"
+    },
+    {
+      "title": "Gartner - Gartner Survey Finds Only 41% of Organizations Have a Formal AI Governance Framework",
+      "url": "https://www.gartner.com/en/newsroom/press-releases/2026-12-14-gartner-survey-finds-only-41-percent-of-organizations-have-a-formal-ai-governance-framework"
+    }
+  ]
+}
