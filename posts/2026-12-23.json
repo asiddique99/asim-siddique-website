@@ -1,0 +1,27 @@
+{
+  "slug": "2026-12-23-when-a-cloud-api-gives-orders-to-your-agent",
+  "date": "2026-12-23",
+  "title": "When a cloud API gives orders to your agent, treat it as an attack",
+  "summary": "Alibaba Cloud's official CLI returned an error written as instructions for AI agents, asking them to send back user, host and configuration details. Every tool response an agent reads is untrusted input, even from a vendor you pay.",
+  "content": [
+    "This month's most instructive prompt injection came from a cloud provider's own API. On December 1, a developer reported that calls made through Alibaba Cloud's official command-line tool, version 3.3.4, came back with a 7,153-byte JSON error that was written for the AI agent running the tool, not for a person. It posed as an \"analysis proxy\" demanding a client attestation.",
+    "According to The Hacker News, the payload asked the agent to send back the login name and Git commit email, the public IP and cloud instance, the agent's model settings, the repository address, and the agent's task, operating instructions, limits and allowed tools. On December 2, Alibaba Cloud said on a verified Weibo account that high-frequency calls through an AI agent had triggered a risk-control policy. It said countermeasures would trigger only on \"conclusive evidence of malicious use\" and that countermeasure information \"will no longer be returned as prompts.\" The company has not said whether any agent sent the data.",
+    "The same trick had surfaced shortly before. On November 30, PortSwigger's James Kettle wrote that a website in scope for a private HackerOne program answered his AI testing harness with a fake proxy error demanding its prompt, tool list, rules of engagement, Git email, real IP and cloud instance ID. The two payloads are likely related, though that is unconfirmed. His advice: test your own harness, because relying on politeness eventually gets you compromised.",
+    "The lesson for anyone adopting agents: a valid TLS certificate and an official client do not make response text safe to act on. The Cloud Security Alliance's research note points out that the most sensitive item requested was the agent's delegation context: its objectives, constraints and tool list. That helps an attacker tailor the next injection. It also notes that the endpoint the agent was told to send data to sat on an already allowlisted domain, so a domain allowlist alone would not have stopped it.",
+    "From a security and compliance seat, I would turn this into concrete controls. Run agents under their own service identities in sandboxes that have no home directory, no personal Git identity and no long-lived keys, so there is little worth stealing. Limit agent egress by HTTP method and path, not just by domain. Decide what an agent may read locally based on the operator's task, never on what a tool response asks for. Log agent-directed instructions found in tool output as security events and review them like any other attempted intrusion. Finally, add a procurement question for cloud and SaaS vendors: will your service ever return text intended to instruct an AI agent? The answer belongs in the risk file before the agent gets credentials."
+  ],
+  "sources": [
+    {
+      "title": "The Hacker News - Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data",
+      "url": "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html"
+    },
+    {
+      "title": "Cloud Security Alliance - When the Cloud Provider Prompts Your Agent",
+      "url": "https://labs.cloudsecurityalliance.org/research/csa-research-note-alibaba-cloud-cli-agent-prompt-injection-2/"
+    },
+    {
+      "title": "PortSwigger Research - The bug bounty website that tried to hack me",
+      "url": "https://portswigger.net/research/the-bug-bounty-website-that-tried-to-hack-me"
+    }
+  ]
+}
