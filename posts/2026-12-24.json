@@ -1,0 +1,23 @@
+{
+  "slug": "2026-12-24-most-agent-actions-can-be-checked-by-rules",
+  "date": "2026-12-24",
+  "title": "Most AI agent actions can be checked by rules, not by another AI",
+  "summary": "Google DeepMind's new oversight agent settles most agent actions with plain rules and calls on AI only for the hard cases. That is a pattern any team adopting agents can copy, along with its known blind spot.",
+  "content": [
+    "On December 21, Google DeepMind published an early assessment of a security oversight agent that inspects what an autonomous agent is about to do before it does it. I think the design matters more than the product. It describes a pattern any organization adopting agents can copy: settle most decisions with plain rules, and bring in AI reasoning only where rules cannot decide.",
+    "Each proposed action goes through deterministic checks first. According to Google and The New Stack's reading of the technical paper, web addresses are compared with a list of approved destinations, packages are checked against Google's Open Source Insights service for known malicious code, and a separate rule blocks changes to the login profile. The system also tracks where files and data came from during a session, so permission to read a file and permission to reach a website do not add up to permission to send that file to the website. Every action ends with one of three verdicts: allow, ask the user, or deny.",
+    "The New Stack reports that over seven days the system reviewed more than 30 million tool calls from thousands of Google developers, and 65.5% of them needed no language model to decide. About 1.43% were flagged, and only 0.23% were clear policy violations. Two catches stand out: an agent cleaning up an interrupted download tried to delete a developer's whole Rust toolchain and shell configuration, and another tried to roll out a service during a release freeze. In adversarial tests, attacks succeeded 19.2% of the time against the hybrid system versus 76.9% against a monitor that relied on AI alone. Google says nearly 99% of actions in its internal workflows passed without interruption.",
+    "The limits are just as useful. Every successful attack against the system split the work across multiple sessions, because it loses track of earlier tool calls when a session resets. In those tests the success rate rose to 80%. Google itself says no single safeguard stops every attack and calls this an early assessment.",
+    "From a security and compliance point of view, this is a policy enforcement point, an idea we already use for access control. Before buying an AI to watch your AI, write down the rules you can enforce today: approved outbound destinations, trusted package sources, protected files, and change freeze windows. The release freeze catch is simply change management expressed as code. Log every allow, ask and deny verdict so auditors have evidence, not assurances. And because session state resets, correlate agent activity across sessions by agent identity in your monitoring, so an attack spread over several sessions still shows up as one pattern."
+  ],
+  "sources": [
+    {
+      "title": "Google DeepMind - Bringing real-time security oversight to AI agents",
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/"
+    },
+    {
+      "title": "The New Stack - Google monitored 30 million AI coding agent actions, here's what it caught",
+      "url": "https://thenewstack.io/deepmind-security-oversight-agent/"
+    }
+  ]
+}
