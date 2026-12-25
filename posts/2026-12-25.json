@@ -1,0 +1,24 @@
+{
+  "slug": "2026-12-25-ai-agent-near-misses-test-recovery",
+  "date": "2026-12-25",
+  "title": "Nearly every agent rollout has a near miss, so test how you recover",
+  "summary": "An EY survey of 1,754 leaders found 99% had an AI agent issue or near miss in a year, yet only 6% can monitor, detect and recover across most of their agents. Recovery deserves the same testing we give disaster recovery.",
+  "content": [
+    "EY released its first Trust in Agentic AI survey on December 3. Working with Oxford Economics, it asked 1,754 senior business and government leaders in 25 countries and 17 sectors how they run AI agents. The survey was fielded from July 17 to August 19, 2026, and the answers are self-reported.",
+    "The headline number is hard to ignore. 99% of organizations said they had at least one agent issue or near miss in the past 12 months that needed intervention or remediation. That count includes wrong actions that were blocked before they had any effect, and EY did not measure severity. Still, 53% reported an issue with potential consequences such as data exposure, privacy breaches or intellectual property risk.",
+    "The authority side has moved faster than the safety side. 41% let agents make or approve material business decisions, 21% let agents start financial transactions and 19% let them sign and execute contracts. On controls, 52% apply live monitoring to most or all agents and 65% can halt an agent or revoke its access immediately. Only 6% have what EY calls an agentic chain of control, meaning monitoring, detection and recovery across most or all agents.",
+    "That small group reported better results. Among organizations that saw an incorrect agent action, 77% of those with the chain of control stopped every such action before it took effect, compared with 62% of the rest. They were also more likely to name task-level time or cost savings as a top outcome, 64% versus 39%. EY is careful to say this shows correlation, not causation, and I read it the same way.",
+    "From an operations point of view, the recommendation I care about most is EY's advice to test recovery with realistic failure scenarios, the way organizations already test cyber resilience. A kill switch nobody has pulled in a drill is an assumption, not a control. I would treat each agent with real authority like any other production system in the disaster recovery plan: a named owner, a documented way to stop it, a way to revoke its credentials, and a way to reverse or compensate for what it already did.",
+    "A practical starting point is a quarterly exercise. Pick one agent that can move money, change records or touch customer data. Inject a bad instruction in a test environment, time how long it takes to detect, stop and roll back, and write down what failed. Then match the agent's permissions to what you proved you can recover from. Auditors will ask for evidence, and a tested runbook is the evidence."
+  ],
+  "sources": [
+    {
+      "title": "PR Newswire (EY) - EY survey: Organizations with connected AI agent controls more likely to report greater savings and to reinvest in growth",
+      "url": "https://www.prnewswire.com/il/news-releases/ey-survey-organizations-with-connected-ai-agent-controls-more-likely-to-report-greater-savings-and-to-reinvest-in-growth-302957206.html"
+    },
+    {
+      "title": "CDO Magazine - EY Survey: 99% of Organizations Report AI Agent Incidents or Near Misses",
+      "url": "https://www.cdomagazine.tech/aiml/ey-survey-99-of-organizations-report-ai-agent-incidents-or-near-misses"
+    }
+  ]
+}
