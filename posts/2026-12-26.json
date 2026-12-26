@@ -1,0 +1,24 @@
+{
+  "slug": "2026-12-26-agents-stall-when-approvals-are-built-for-people",
+  "date": "2026-12-26",
+  "title": "AI agents stall in pilot when the approval process is built for people",
+  "summary": "Two December Gartner surveys point the same way: 35% of organizations keep AI boxed into a few production areas, and 74% offer no fast-track approval for teams with a strong compliance record. Agent scale depends on how governance is staffed and run.",
+  "content": [
+    "Gartner published two survey releases this month that read well side by side. On December 8 it reported that 35% of organizations restrict AI to a few specific production areas, which Gartner treats as still being in the pilot phase. That survey covered 298 senior infrastructure, operations and AI strategy leaders, polled from June through August 2026. On December 14 it reported on 697 AI leaders surveyed in July and August: 92% use AI in at least one business process, but only 41% have a formal AI governance framework.",
+    "The pilot-phase release is explicit about agents. Gartner says agentic systems can make decisions, start actions and run workflows at a speed and scale that traditional oversight was not built for. Its analyst Mark Margevicius argues that many firms think they have an AI problem when they really have an operating model problem, because they are trying to scale autonomous systems with processes designed for people. The most cited barrier to scaling, at 31% of respondents, was not being able to show clear, measurable value or ROI.",
+    "The governance release explains part of why. The top barrier, named by 44% of organizations, is a shortage of qualified people to design and run AI governance. 44% lack mandatory, role-specific AI literacy and risk training, and 43% do not embed AI stewards or champions in business lines. The number that stood out to me is that 74% do not use fast-track approval for teams with a strong compliance history. Every request waits in the same queue, whatever the team's record.",
+    "From a compliance seat, that last finding is the practical one. Risk-based review is not new. We already treat a standard change differently from an emergency change. Agents deserve the same tiering. An agent that reads a knowledge base with a read-only identity should not wait as long as one that can move money or change production. If every agent request gets the full review, the reviewers become the bottleneck, and teams either stop asking or start working around the process.",
+    "Gartner also found that 43% leave governance and compliance costs out of their AI value calculations, and only 15% track AI value, total AI costs and forecast costs together. If the cost of review, logging, access recertification and training is not counted, the business case looks better on paper than in operation.",
+    "My takeaway for teams trying to move agents out of pilot: write down two or three risk tiers based on what an agent can reach and change, give each tier its own approval path and evidence requirements, and let a team with a clean audit history use the faster path. Then put the cost of running that process into the business case. Governance that is staffed and tiered is what lets more agents reach production safely."
+  ],
+  "sources": [
+    {
+      "title": "Gartner - Gartner Says 35% of Organizations Remain Locked in the AI Pilot Phase",
+      "url": "https://www.gartner.com/en/newsroom/press-releases/2026-12-09-gartner-says-35-percent-of-organizations-remain-locked-in-the-ai-pilot-phase"
+    },
+    {
+      "title": "Gartner - Gartner Survey Finds Only 41% of Organizations Have a Formal AI Governance Framework",
+      "url": "https://www.gartner.com/en/newsroom/press-releases/2026-12-14-gartner-survey-finds-only-41-percent-of-organizations-have-a-formal-ai-governance-framework"
+    }
+  ]
+}
