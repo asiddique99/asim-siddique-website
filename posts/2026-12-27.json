@@ -1,0 +1,28 @@
+{
+  "slug": "2026-12-27-agents-that-move-money-need-a-written-mandate",
+  "date": "2026-12-27",
+  "title": "AI agents that move money need a written mandate, not just a login",
+  "summary": "Banks and payment networks are piloting ways to check an AI agent's identity and authority before it pays. The law has not settled who carries the loss when an agent overreaches, so the record of what the agent was allowed to do is your best protection.",
+  "content": [
+    "AI agents are starting to pay invoices and move funds, not just draft emails. Global Finance Magazine reported in November on two live pilots. In one, Visa, BILL and Billtrust let AI agents initiate and complete approved buyer invoice payments, with Billtrust using Visa's Trusted Agent Protocol to recognize and authenticate the agent. In the other, a Hyundai Card agent manages euro liquidity in a J.P. Morgan Kinexys account under a digitally signed mandate. Kinexys verifies the agent's identity and authority, checks the request against the mandate, and then executes it, escalates it to a person, or denies it.",
+    "That last pattern is the part I would copy. The question is not only whether the agent is who it says it is. It is whether this specific payment falls inside what someone actually authorized. A December piece in FinTech Futures put it in plain terms through a Pega director: how much can the agent spend, with whom, for what purpose, and for how long.",
+    "The legal side is less settled than the technology. Freshfields, in its 2027 data law trends review, says no single law governs agentic commerce. Payments, contract, consumer protection and liability rules each cover part of the same transaction. The EU's provisional PSD3 and Payment Services Regulation package does not address agentic payments, the proposed AI Liability Directive was withdrawn in October 2025, and the revised Product Liability Directive excludes pure economic loss. In the UK, the firm notes, the risk of harm often lies where it falls. California's AB 316 goes the other way for defendants: you cannot argue that the AI acted on its own.",
+    "Put those together and the practical conclusion is simple. If something goes wrong, the outcome will turn on evidence. A FraudNet co-founder quoted by FinTech Futures said liability will come down to records of what was authorized and what the agent did. Freshfields recommends the same thing: keep records of each agent's authority, how each action was authorized, and what the agent actually did.",
+    "From a security and compliance view, I would treat an agent's payment mandate like any other privileged access grant. Write it down in a form a system can enforce: amount limits, approved payees, purpose and an expiry date. Give the agent its own identity rather than a shared service account. Log every request with the mandate version it was checked against. Route anything outside the mandate to a named human approver. Then test revocation, because a mandate you cannot pull quickly is not much of a control.",
+    "None of this has to wait for regulators. The pilots show the controls can be built today, and the records you keep now are the ones you will need in the first dispute."
+  ],
+  "sources": [
+    {
+      "title": "Global Finance Magazine - Know-Your-Agent Testing Targets Agentic Payment Fraud",
+      "url": "https://gfmag.com/technology/know-your-agent-pilots-target-agentic-payment-fraud/"
+    },
+    {
+      "title": "FinTech Futures - Agentic payments in 2027: The route to the mainstream",
+      "url": "https://www.fintechfutures.com/ai-in-fintech/agentic-payments-in-2027-the-route-to-the-mainstream"
+    },
+    {
+      "title": "Freshfields - When AI starts to transact: The legal architecture for agentic commerce",
+      "url": "https://www.freshfields.com/de/unser-denken/campaigns/2027-data-law-trends/when-ai-starts-to-transact-the-legal-architecture-for-agentic-commerce"
+    }
+  ]
+}
