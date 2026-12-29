@@ -1,0 +1,24 @@
+{
+  "slug": "2026-12-29-ai-agent-costs-need-a-ledger",
+  "date": "2026-12-29",
+  "title": "If you can't report what your AI agents cost, you can't govern them",
+  "summary": "A new survey of 603 technology leaders found 87% could not say from a single system what their AI agents cost last month. As 2027 budgets close, agent cost reporting is a control, not just a finance chore.",
+  "content": [
+    "Most of the year's agent surveys measured adoption. A December survey from Klique, a vendor of AI control software, asked a different question: if the CFO asked tomorrow what your AI agents consumed and cost last month, could you answer? Of 603 CIOs, CTOs and senior technology leaders at organizations of 2,000 or more employees already running agentic AI, 87% said they could not answer immediately from a single system. Only 13% could produce that report on demand.",
+    "The timing matters. Zapier's 2026 AI Agents survey of 513 U.S. enterprise leaders found 71% have agents in production, up from 40% a year earlier, and 90% say they are certain or likely to increase agent investment over the next year. The Klique survey found 77% face pressure to prove AI results at most planning cycles or at every board meeting. Spending is going up while the ability to account for it lags behind.",
+    "I read the cost numbers as a symptom of something I care about more. The same Klique survey found only 12% give every agent a unique, scoped identity, which means most have some agents running on shared or inherited credentials. Visibility dropped from 58% for employees using AI coding tools to 17% for agents and service accounts. If you cannot tie an API call or a token bill to a specific agent, you also cannot tie an action in a system log to that agent. Cost attribution and audit attribution fail for the same reason.",
+    "One caution on the source. Klique sells software in this space and the release was a paid press release, so the framing favors its market. The sample was also screened to organizations already running agents, so it does not describe everyone. Still, the methodology was published with a margin of error of plus or minus 4 points, and the identity finding lines up with what least-privilege programs keep running into.",
+    "My practical takeaway from a security and compliance seat is to build the cost ledger and the access ledger together. Give each agent its own identity before it reaches production, and tag its credentials, API keys and cloud resources with that identity and an owning team. Then the same tag answers the CFO's question and the auditor's question. Set a budget threshold per agent and alert on it the way you would alert on unusual login activity, because a sudden spike in spend is often the first visible sign that an agent is looping, misconfigured or being misused.",
+    "Make cost reporting part of the go-live checklist. If an agent cannot show what it did, under which identity, and what it cost last month, it is not ready for production."
+  ],
+  "sources": [
+    {
+      "title": "Yahoo Finance (ACCESS Newswire) - Blank Checks for AI Agents: 87% of Enterprise Tech Leaders Can't Tell the CFO What AI Agents Cost Today, Klique Survey Finds",
+      "url": "https://finance.yahoo.com/technology/ai/articles/blank-checks-ai-agents-87-180000234.html"
+    },
+    {
+      "title": "Zapier - 88% of enterprises now use or test AI agents, but most still need a human in the loop",
+      "url": "https://zapier.com/blog/ai-agents-survey/"
+    }
+  ]
+}
