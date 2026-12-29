@@ -1,0 +1,24 @@
+{
+  "slug": "2026-12-28-ai-agents-should-not-inherit-their-owners-permissions",
+  "date": "2026-12-28",
+  "title": "AI agents should not inherit the full permissions of the people they serve",
+  "summary": "A new Ory survey finds that firms giving AI agents human-level access are twice as likely to lack the controls needed to trace and stop them. Least privilege for agents is overdue.",
+  "content": [
+    "A survey released today by identity company Ory, reported by Help Net Security, puts a number on a pattern I have been worried about. 47% of respondents said their AI agents have the same or more access than the people they act for or work alongside. Among those organizations, 51% answered no to at least one of five basic security capabilities. Where agents were kept on narrower permissions, that figure was 24%. Ory is careful to call this an association, not proof of cause, but the direction is hard to ignore.",
+    "The five capabilities are a useful checklist on their own: identify which agent acted, trace whose authority it used, explain why the action was authorized, reconstruct what it did, and stop it or revoke its access immediately. Almost everyone (94%) said they can identify the agent. Explaining why an action was allowed and reconstructing what happened were the weakest, at 76% each. Even among the 97 respondents who said their agents were under control, 52% said no or not sure to at least one item.",
+    "A separate survey from Klique, a press release covering 603 technology leaders at large companies already running agents, points the same way. Only 12% give every agent a unique, scoped identity, and 87% have at least some agents running on shared or inherited credentials. Visibility drops from 58% for employees using AI coding tools to 17% for agents and service accounts.",
+    "The Ory examples make the risk concrete. A coding agent fixing a minor bug can inherit a developer's ability to change production. An invoice-checking agent can end up able to alter supplier payment details. Neither task needs that access. The agent simply got whatever the person who launched it had.",
+    "The cost is not only risk. Ory found that 81% delayed or held back at least one agent in the past year over security or compliance concerns, and nearly a third held back six or more. Only 2% named their identity and access management team as the owner of agent security, even though 47% picked identity and access as the most important layer of defense.",
+    "From where I sit in security and compliance, the fix is the discipline we already apply to service accounts. Give each agent its own identity, scope it to the task rather than to its owner, and log the delegating user alongside the agent on every action. Then test the five capabilities the way you test disaster recovery, including the revoke step. Bring the IAM team in as an owner, not a reviewer. If an auditor asks why an agent was allowed to do something, the answer should come from a record, not a guess."
+  ],
+  "sources": [
+    {
+      "title": "Help Net Security - Companies give AI agents human-level access, often without a key security control",
+      "url": "https://www.helpnetsecurity.com/2026/12/28/ory-report-firms-ai-agent-permissions/"
+    },
+    {
+      "title": "Yahoo Finance (ACCESS Newswire) - Blank Checks for AI Agents: 87% of Enterprise Tech Leaders Can't Tell the CFO What AI Agents Cost Today, Klique Survey Finds",
+      "url": "https://finance.yahoo.com/technology/ai/articles/blank-checks-ai-agents-87-180000234.html"
+    }
+  ]
+}
