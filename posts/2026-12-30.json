@@ -1,0 +1,24 @@
+{
+  "slug": "2026-12-30-workers-want-to-watch-ai-agents-work",
+  "date": "2026-12-30",
+  "title": "Workers will give AI agents more work if they can watch and step in",
+  "summary": "A WalkMe survey finds 79% of US workers would let AI do more if they could watch it and take over. EY finds oversight already feels like extra work. Design agent rollouts around visibility, approval and easy error reporting.",
+  "content": [
+    "Most of the debate about AI agent autonomy happens among vendors and executives. Two recent surveys ask the people who actually work next to these agents, and their answer is clear. They will delegate more, but only if they can see what the agent is doing.",
+    "WalkMe's AI at Work Pulse, run by Propeller Insights from November 25 to December 5, surveyed 2,120 US workers who already use AI tools on the job. 79% said they would let AI handle more of their work if they could watch it on screen and step in at any moment. Asked how AI should operate, 52% want to approve every action and 36% want to approve only important ones. Just 7% want the agent to finish and report afterward, and only 6% would let it do five common actions, such as replying to messages or making payments, without asking first. For payments and changes to company systems, 46% preferred on-screen AI and 23% background AI. WalkMe sells AI adoption software, so I read the exact numbers with that in mind, but the direction is hard to miss.",
+    "EY's 2026 Work Reimagined study, covering 21,500 employees in more than 70 countries, shows the cost side. 75% of AI-confident employees said overseeing agents takes more effort than doing the tasks themselves, and so did 43% of the AI-cautious group. 85% admitted at least one risky AI practice in the past year, such as using a personal AI account for work.",
+    "Put together, this tells me oversight is the real adoption bottleneck. If supervising an agent is harder than doing the job, people will either avoid the agent or stop supervising it. Neither outcome is what a governance program wants.",
+    "Another WalkMe finding worries me more from a compliance point of view. When AI makes a mistake, the most common response was to fix it quietly (38%), and 53% said the person who used the AI is most likely to be blamed. Errors that get fixed quietly never reach a log, a risk register or a root cause review.",
+    "My practical takeaways are simple. Pick agent tools that show each step and let the user pause or take over, and record those steps in an audit trail you can review later. Require explicit approval for payments and system changes, and relax it only for low-risk work like scheduling. Give people a fast, blame-free way to report agent errors, the same way we handle near misses in operations. And count oversight time when you measure ROI, because an agent that saves an hour and costs ninety minutes of watching is not a saving."
+  ],
+  "sources": [
+    {
+      "title": "Inc. - Nearly 4 in 5 workers would give AI more of their jobs if they could watch it work",
+      "url": "https://inc.com/dan-schawbel/nearly-4-in-5-workers-would-give-ai-more-of-their-jobs-if-they-could-watch-it-work/91459435"
+    },
+    {
+      "title": "Fast Company - What are companies getting wrong about AI? Here's what a survey of 21,500 workers found",
+      "url": "https://www.fastcompany.com/91657880/w_32"
+    }
+  ]
+}
