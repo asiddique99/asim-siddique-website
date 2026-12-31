@@ -1,0 +1,31 @@
+{
+  "slug": "2026-12-31-ai-agents-meet-colorado-and-california-decision-rules",
+  "date": "2026-12-31",
+  "title": "AI agents that shape decisions about people face new rules tomorrow",
+  "summary": "On January 1, 2027, Colorado's SB 26-189 and California's CCPA rules on automated decision-making both take effect. If an AI agent helps decide on hiring, lending, housing or care, it now needs notices, records and a human to appeal to.",
+  "content": [
+    "Most AI agent governance talk is about permissions and cost. Tomorrow, two state rule sets turn a different question into a legal one: when an agent helps decide something about a person, can you explain its role and put a human in front of the outcome? On January 1, 2027, Colorado's SB 26-189 and California's CCPA regulations on automated decision-making technology both start to apply.",
+    "Colorado's law, signed on May 14, 2026, replaced the state's original AI Act. It covers technology used to materially influence a consequential decision, such as employment, lending, housing, insurance, health care or public benefits. Developers must give deployers documentation on intended uses, training data categories, known limitations and how humans should review results. Deployers must give notice at the point of interaction, explain the technology's role within 30 days of an adverse outcome, and offer meaningful human review. Both sides must keep compliance records for at least three years.",
+    "California's rules apply when automated technology substantially replaces human decision-making on significant decisions about employment, finances, health care, housing or education. Businesses must give a pre-use notice, honor an opt-out unless an exception applies, and answer access requests explaining how the tool processed a person's information and how its output was used. Offering an appeal to a human reviewer who can overturn the result is one way to avoid the opt-out. As DLA Piper points out, Colorado's \"materially influence\" test is broader than California's, so an agent that only drafts a recommendation may still be in scope there.",
+    "Neither law says \"agent,\" and that is the point. An agent that screens resumes, triages a claim or scores a loan file is automated decision-making whether or not anyone calls it that. Enforcement timing in Colorado may also be affected by litigation; one compliance tracker reports a federal court order in X.AI v. Weiser that currently limits the attorney general's enforcement. I would not treat that as a reason to wait. California's rules face no such limit.",
+    "From a compliance seat, my first step would be an inventory. List every agent and workflow that touches a decision about a customer, applicant, employee or member, and tag which ones could change the outcome. For each one, confirm the agent's actions and inputs are logged in a form you can turn into a plain-language explanation within 30 days. Make sure an adverse result can be routed to a named human with authority to reverse it, and that this path is tested, not just documented. Finally, ask your vendors for the developer documentation Colorado now requires. If they cannot provide it, that tells you something about how ready the agent is for regulated work."
+  ],
+  "sources": [
+    {
+      "title": "Colorado General Assembly - SB26-189 Automated Decision-Making Technology",
+      "url": "https://leg.colorado.gov/bills/sB26-189"
+    },
+    {
+      "title": "National Law Review - Deadline Approaches for Complying With California Rules on Automated Decision-making Technology",
+      "url": "https://natlawreview.com/article/deadline-approaches-complying-california-rules-automated-decision-making-technology"
+    },
+    {
+      "title": "DLA Piper - Colorado pulls back on AI regulation",
+      "url": "https://www.dlapiper.com/en/insights/publications/2026/05/colorado-pulls-back-on-ai-regulation"
+    },
+    {
+      "title": "SuperintelligenceCompliance.ai - Agentic AI governance: which laws already reach AI agents",
+      "url": "https://superintelligencecompliance.ai/guides/agentic-ai-governance"
+    }
+  ]
+}
