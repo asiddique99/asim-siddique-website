@@ -1,0 +1,31 @@
+{
+  "slug": "2027-01-01-ai-agent-platforms-retire-plan-for-it",
+  "date": "2027-01-01",
+  "title": "AI agent platforms and models retire on schedule, so plan for the exit",
+  "summary": "Baidu closed its AgentBuilder platform on December 31, and OpenAI retires GPT-4o and GPT-4.1 from its API on January 14. Agents built on hosted platforms need an exit plan, an inventory of model dependencies and a tested migration path.",
+  "content": [
+    "The year turned over with a reminder that AI agents run on someone else's platform. Baidu's Wenxin AgentBuilder stopped service on December 31. According to TechNode, Baidu closed creation of new agents and workflows on August 31, announced the full shutdown on November 18, and asked users to back up or migrate their work. After the cutoff, agents, plugins, workflows and knowledge bases built there are unavailable.",
+    "Baidu is not alone. Pandaily reports that Tencent stopped its Yuanqi agent platform on November 9 and its QClaw service on December 24, that Alibaba Cloud's JVS Claw will stop service in March 2027, and that ByteDance's Coze enterprise edition has stopped taking new customers. The reasoning it relays from 36Kr is that standalone agent builders struggled to keep users, while the value for businesses sits in agents wired into orders, inventory and data permissions. The technology is staying. The hosting products around it are changing.",
+    "Models retire too. OpenAI's API deprecations page lists January 14, 2027 as the shutdown date for gpt-4o, gpt-4o-mini, gpt-4.1 and gpt-4.1-mini, with gpt-6-luna as the recommended replacement. The same page says fine-tuned versions follow the same schedule as their base models. That page also states a minimum of six months' notice for generally available models, with exceptions for safety or compliance. The New Stack points out that this notice, sent in October, gave about three months, and that moving to the replacement changes how tool calls and long-prompt pricing work.",
+    "From where I sit in security and operations, this is a continuity problem, and we already know how to handle those. An agent that depends on a hosted builder or a pinned model has a dependency with an end date, the same as an unsupported operating system or middleware release. The difference is that the notice can be short and the change can alter agent behavior, not just its plumbing.",
+    "My practical takeaways. Keep an inventory that records which platform and which model each agent depends on, including fine-tunes. Subscribe someone accountable to vendor deprecation notices and put the dates in the change calendar. Keep exportable copies of agent definitions, prompts, workflows and knowledge sources outside the vendor. Treat a model swap as a change that needs regression testing and a fresh look at what tools and permissions the agent uses, because a new model can call tools differently. And include platform exit in your disaster recovery plan, with a tested path and an owner, before the notice arrives."
+  ],
+  "sources": [
+    {
+      "title": "TechNode - Baidu folds agent platform capabilities into digital human business ahead of shutdown",
+      "url": "https://technode.com/2026/12/16/baidu-folds-agent-platform-capabilities-into-digital-human-business-ahead-of-shutdown/"
+    },
+    {
+      "title": "Pandaily - Baidu, Tencent, Alibaba and ByteDance pull back standalone AI agent platforms",
+      "url": "https://pandaily.com/baidu-tencent-alibaba-bytedance-pull-back-standalone-ai-agent-platforms"
+    },
+    {
+      "title": "OpenAI - API deprecations",
+      "url": "https://developers.openai.com/api/docs/deprecations"
+    },
+    {
+      "title": "The New Stack - OpenAI promised developers six months' notice. GPT-4o users got three.",
+      "url": "https://thenewstack.io/openai-gpt4o-api-shutdown"
+    }
+  ]
+}
